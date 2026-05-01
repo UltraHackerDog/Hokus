@@ -32,14 +32,14 @@ So I built it for myself while learning Chinese.
 
 The extension scans a page and replaces matching English words with Chinese equivalents. When you hover a word, you’ll see the translation and pinyin.
 
-The logic runs directly in the browser using a content script :contentReference[oaicite:0]{index=0}, with vocabulary grouped by HSK level :contentReference[oaicite:1]{index=1}.
+The logic runs directly in the browser using a content script with vocabulary grouped by HSK level.
 
 ---
 
 ## Built with
 
-Plain JavaScript, HTML, and CSS as a Chrome Extension (Manifest V3) :contentReference[oaicite:2]{index=2}.  
-No frameworks, everything runs locally in the browser.
+Plain JavaScript, HTML, and CSS as a Chrome Extension,
+no frameworks, everything runs locally in the browser.
 
 ---
 
