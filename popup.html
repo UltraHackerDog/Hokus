@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Hokus – HSK Word List</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div class="header-row">
+        <h1>Hokus</h1>
+        <label class="toggle-wrap">
+          <span class="toggle-label" id="toggle-label">On</span>
+          <input type="checkbox" id="extension-enabled" checked />
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+      <p class="subtitle">
+        Choose how many HSK levels to use on pages, then hover words in the list
+        to see the Chinese and pinyin.
+      </p>
+      <div id="controls">
+        <label class="control">
+          <span class="control-label">Page replacements</span>
+          <select id="page-level">
+            <option value="1">Up to HSK 1</option>
+            <option value="2">Up to HSK 2</option>
+            <option value="3">Up to HSK 3</option>
+            <option value="4">Up to HSK 4</option>
+            <option value="5">Up to HSK 5</option>
+            <option value="6">Up to HSK 6</option>
+          </select>
+        </label>
+        <label class="control">
+          <span class="control-label">Word list</span>
+          <div id="list-levels" class="level-checkboxes">
+            <label>
+              <input type="checkbox" value="1" checked />
+              HSK 1
+            </label>
+            <label>
+              <input type="checkbox" value="2" />
+              HSK 2
+            </label>
+            <label>
+              <input type="checkbox" value="3" />
+              HSK 3
+            </label>
+            <label>
+              <input type="checkbox" value="4" />
+              HSK 4
+            </label>
+            <label>
+              <input type="checkbox" value="5" />
+              HSK 5
+            </label>
+            <label>
+              <input type="checkbox" value="6" />
+              HSK 6
+            </label>
+          </div>
+        </label>
+      </div>
+      <div id="word-container">
+        <ul id="word-list"></ul>
+        <div id="details">
+          <div id="details-chinese">Hover a word to see details</div>
+          <div id="details-pinyin"></div>
+          <div id="details-english"></div>
+        </div>
+      </div>
+    </div>
+    <script src="words.js"></script>
+    <script src="popup.js"></script>
+  </body>
+  </html>
+

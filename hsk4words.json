@@ -1,0 +1,3002 @@
+[
+  {
+    "english": "love (romantic)",
+    "chinese": "爱情",
+    "pinyin": "àiqíng"
+  },
+  {
+    "english": "arrange",
+    "chinese": "安排",
+    "pinyin": "ānpá"
+  },
+  {
+    "english": "security",
+    "chinese": "安全",
+    "pinyin": "ānquán"
+  },
+  {
+    "english": "on time",
+    "chinese": "按时",
+    "pinyin": "ànshí"
+  },
+  {
+    "english": "according to",
+    "chinese": "按照",
+    "pinyin": "ànzhào"
+  },
+  {
+    "english": "percent",
+    "chinese": "百分之",
+    "pinyin": "bǎifēnzhī"
+  },
+  {
+    "english": "stick;excellent",
+    "chinese": "棒",
+    "pinyin": "bàng"
+  },
+  {
+    "english": "Steamed stuffed bun",
+    "chinese": "包子",
+    "pinyin": "bāozi"
+  },
+  {
+    "english": "protect",
+    "chinese": "保护",
+    "pinyin": "bǎohù"
+  },
+  {
+    "english": "ensure",
+    "chinese": "保证",
+    "pinyin": "bǎozhèng"
+  },
+  {
+    "english": "Hold",
+    "chinese": "抱",
+    "pinyin": "bào"
+  },
+  {
+    "english": "feel sorry",
+    "chinese": "抱歉",
+    "pinyin": "bàoqiàn"
+  },
+  {
+    "english": "sign up",
+    "chinese": "报名",
+    "pinyin": "bàomíng"
+  },
+  {
+    "english": "times",
+    "chinese": "倍",
+    "pinyin": "bè"
+  },
+  {
+    "english": "originally",
+    "chinese": "本来",
+    "pinyin": "běnlá"
+  },
+  {
+    "english": "stupid",
+    "chinese": "笨",
+    "pinyin": "bèn"
+  },
+  {
+    "english": "such as",
+    "chinese": "比如",
+    "pinyin": "bǐrú"
+  },
+  {
+    "english": "graduation",
+    "chinese": "毕业",
+    "pinyin": "bìyè"
+  },
+  {
+    "english": "Times",
+    "chinese": "遍",
+    "pinyin": "biàn"
+  },
+  {
+    "english": "standard",
+    "chinese": "标准",
+    "pinyin": "biāozhǔn"
+  },
+  {
+    "english": "form",
+    "chinese": "表格",
+    "pinyin": "biǎogé"
+  },
+  {
+    "english": "Express",
+    "chinese": "表示",
+    "pinyin": "biǎoshì"
+  },
+  {
+    "english": "perform",
+    "chinese": "表演",
+    "pinyin": "biǎoyǎn"
+  },
+  {
+    "english": "Praise",
+    "chinese": "表扬",
+    "pinyin": "biǎoyáng"
+  },
+  {
+    "english": "Biscuits",
+    "chinese": "饼干",
+    "pinyin": "bǐnggān"
+  },
+  {
+    "english": "also",
+    "chinese": "并且",
+    "pinyin": "bìngqiě"
+  },
+  {
+    "english": "PhD; doctorate",
+    "chinese": "博士",
+    "pinyin": "bóshì"
+  },
+  {
+    "english": "However",
+    "chinese": "不过",
+    "pinyin": "búguò"
+  },
+  {
+    "english": "have to",
+    "chinese": "不得不",
+    "pinyin": "bùdébù"
+  },
+  {
+    "english": "no matter",
+    "chinese": "不管",
+    "pinyin": "bùguǎn"
+  },
+  {
+    "english": "not only",
+    "chinese": "不仅",
+    "pinyin": "bùjǐn"
+  },
+  {
+    "english": "Part",
+    "chinese": "部分",
+    "pinyin": "bùfen"
+  },
+  {
+    "english": "wipe",
+    "chinese": "擦",
+    "pinyin": "cā"
+  },
+  {
+    "english": "guess",
+    "chinese": "猜",
+    "pinyin": "cā"
+  },
+  {
+    "english": "Material Science",
+    "chinese": "材料",
+    "pinyin": "cáiliào"
+  },
+  {
+    "english": "visit",
+    "chinese": "参观",
+    "pinyin": "cānguān"
+  },
+  {
+    "english": "Restaurant",
+    "chinese": "餐厅",
+    "pinyin": "cāntīng"
+  },
+  {
+    "english": "Almost",
+    "chinese": "差不多",
+    "pinyin": "chàbuduō"
+  },
+  {
+    "english": "taste",
+    "chinese": "尝",
+    "pinyin": "cháng"
+  },
+  {
+    "english": "The Great Wall",
+    "chinese": "长城",
+    "pinyin": "chángchéng"
+  },
+  {
+    "english": "The Yangtze River",
+    "chinese": "长江",
+    "pinyin": "chángjiāng"
+  },
+  {
+    "english": "site",
+    "chinese": "场",
+    "pinyin": "chǎng"
+  },
+  {
+    "english": "Exceed",
+    "chinese": "超过",
+    "pinyin": "chāoguò"
+  },
+  {
+    "english": "Toilet",
+    "chinese": "厕所",
+    "pinyin": "cèsuǒ"
+  },
+  {
+    "english": "Success",
+    "chinese": "成功",
+    "pinyin": "chénggōng"
+  },
+  {
+    "english": "Become",
+    "chinese": "成为",
+    "pinyin": "chéngwé"
+  },
+  {
+    "english": "honest",
+    "chinese": "诚实",
+    "pinyin": "chéngshí"
+  },
+  {
+    "english": "ride",
+    "chinese": "乘坐",
+    "pinyin": "chéngzuò"
+  },
+  {
+    "english": "Be amazed",
+    "chinese": "吃惊",
+    "pinyin": "chījīng"
+  },
+  {
+    "english": "again",
+    "chinese": "重新",
+    "pinyin": "chóngxīn"
+  },
+  {
+    "english": "smoking",
+    "chinese": "抽烟",
+    "pinyin": "chōuyān"
+  },
+  {
+    "english": "A business travel",
+    "chinese": "出差",
+    "pinyin": "chūchā"
+  },
+  {
+    "english": "Set out",
+    "chinese": "出发",
+    "pinyin": "chūfā"
+  },
+  {
+    "english": "Birth",
+    "chinese": "出生",
+    "pinyin": "chūshēng"
+  },
+  {
+    "english": "Appear",
+    "chinese": "出现",
+    "pinyin": "chūxiàn"
+  },
+  {
+    "english": "Kitchen",
+    "chinese": "厨房",
+    "pinyin": "chúfáng"
+  },
+  {
+    "english": "Fax",
+    "chinese": "传真",
+    "pinyin": "chuánzhēn"
+  },
+  {
+    "english": "Window",
+    "chinese": "窗户",
+    "pinyin": "chuānghu"
+  },
+  {
+    "english": "terms, words",
+    "chinese": "词语",
+    "pinyin": "cíyǔ"
+  },
+  {
+    "english": "Always",
+    "chinese": "从来",
+    "pinyin": "cónglá"
+  },
+  {
+    "english": "careless",
+    "chinese": "粗心",
+    "pinyin": "cūxīn"
+  },
+  {
+    "english": "Deposit",
+    "chinese": "存",
+    "pinyin": "cún"
+  },
+  {
+    "english": "error",
+    "chinese": "错误",
+    "pinyin": "cuòwù"
+  },
+  {
+    "english": "Answer",
+    "chinese": "答案",
+    "pinyin": "dá'àn"
+  },
+  {
+    "english": "Say hello",
+    "chinese": "打招呼",
+    "pinyin": "dǎzhāohu"
+  },
+  {
+    "english": "dress up",
+    "chinese": "打扮",
+    "pinyin": "dǎban"
+  },
+  {
+    "english": "Disturb",
+    "chinese": "打扰",
+    "pinyin": "dǎrǎo"
+  },
+  {
+    "english": "Print",
+    "chinese": "打印",
+    "pinyin": "dǎyìn"
+  },
+  {
+    "english": "Discount",
+    "chinese": "打折",
+    "pinyin": "dǎzhé"
+  },
+  {
+    "english": "To make an injection",
+    "chinese": "打针",
+    "pinyin": "dǎzhēn"
+  },
+  {
+    "english": "Probably",
+    "chinese": "大概",
+    "pinyin": "dàgà"
+  },
+  {
+    "english": "Embassy",
+    "chinese": "大使馆",
+    "pinyin": "dàshǐguǎn"
+  },
+  {
+    "english": "about",
+    "chinese": "大约",
+    "pinyin": "dàyuē"
+  },
+  {
+    "english": "wear",
+    "chinese": "戴",
+    "pinyin": "dà"
+  },
+  {
+    "english": "doctor",
+    "chinese": "大夫",
+    "pinyin": "dàifu"
+  },
+  {
+    "english": "When",
+    "chinese": "当",
+    "pinyin": "dāng"
+  },
+  {
+    "english": "at that time",
+    "chinese": "当时",
+    "pinyin": "dāngshí"
+  },
+  {
+    "english": "knife",
+    "chinese": "刀",
+    "pinyin": "dāo"
+  },
+  {
+    "english": "Guide",
+    "chinese": "导游",
+    "pinyin": "dǎoyóu"
+  },
+  {
+    "english": "inverted",
+    "chinese": "倒",
+    "pinyin": "dào"
+  },
+  {
+    "english": "everywhere",
+    "chinese": "到处",
+    "pinyin": "dàochù"
+  },
+  {
+    "english": "To the end",
+    "chinese": "到底",
+    "pinyin": "dàodǐ"
+  },
+  {
+    "english": "apologize",
+    "chinese": "道歉",
+    "pinyin": "dàoqiàn"
+  },
+  {
+    "english": "Proud",
+    "chinese": "得意",
+    "pinyin": "déyì"
+  },
+  {
+    "english": "location",
+    "chinese": "地点",
+    "pinyin": "dìdiǎn"
+  },
+  {
+    "english": "have to",
+    "chinese": "得（助动词）",
+    "pinyin": "dě"
+  },
+  {
+    "english": "Boarding pass",
+    "chinese": "登机牌",
+    "pinyin": "dēngjīpá"
+  },
+  {
+    "english": "děng Wait (verb)",
+    "chinese": "等",
+    "pinyin": "（动）"
+  },
+  {
+    "english": "low",
+    "chinese": "低",
+    "pinyin": "dī"
+  },
+  {
+    "english": "bottom",
+    "chinese": "底",
+    "pinyin": "dǐ"
+  },
+  {
+    "english": "earth",
+    "chinese": "地球",
+    "pinyin": "dìqiú"
+  },
+  {
+    "english": "address",
+    "chinese": "地址",
+    "pinyin": "dìzhǐ"
+  },
+  {
+    "english": "fall",
+    "chinese": "掉",
+    "pinyin": "diào"
+  },
+  {
+    "english": "investigation",
+    "chinese": "调查",
+    "pinyin": "diàochá"
+  },
+  {
+    "english": "lose",
+    "chinese": "丢",
+    "pinyin": "diū"
+  },
+  {
+    "english": "action",
+    "chinese": "动作",
+    "pinyin": "dòngzuò"
+  },
+  {
+    "english": "Traffic jam",
+    "chinese": "堵车",
+    "pinyin": "dǔchē"
+  },
+  {
+    "english": "belly",
+    "chinese": "肚子",
+    "pinyin": "dùzi"
+  },
+  {
+    "english": "Short message",
+    "chinese": "短信",
+    "pinyin": "duǎnxìn"
+  },
+  {
+    "english": "about",
+    "chinese": "对于",
+    "pinyin": "duìyú"
+  },
+  {
+    "english": "dialogue",
+    "chinese": "对话",
+    "pinyin": "duìhuà"
+  },
+  {
+    "english": "Opposite side",
+    "chinese": "对面",
+    "pinyin": "duìmiàn"
+  },
+  {
+    "english": "and",
+    "chinese": "而",
+    "pinyin": "ér"
+  },
+  {
+    "english": "children",
+    "chinese": "儿童",
+    "pinyin": "értóng"
+  },
+  {
+    "english": "Happen",
+    "chinese": "发生",
+    "pinyin": "fāshēng"
+  },
+  {
+    "english": "Development",
+    "chinese": "发展",
+    "pinyin": "fāzhǎn"
+  },
+  {
+    "english": "Law",
+    "chinese": "法律",
+    "pinyin": "fǎlǜ"
+  },
+  {
+    "english": "translate",
+    "chinese": "翻译",
+    "pinyin": "fānyì"
+  },
+  {
+    "english": "annoyance",
+    "chinese": "烦恼",
+    "pinyin": "fánnǎo"
+  },
+  {
+    "english": "Opposition",
+    "chinese": "反对",
+    "pinyin": "fǎnduì"
+  },
+  {
+    "english": "Method",
+    "chinese": "方法",
+    "pinyin": "fāngfǎ"
+  },
+  {
+    "english": "Aspect",
+    "chinese": "方面",
+    "pinyin": "fāngmiàn"
+  },
+  {
+    "english": "direction",
+    "chinese": "方向",
+    "pinyin": "fāngxiàng"
+  },
+  {
+    "english": "landlord",
+    "chinese": "房东",
+    "pinyin": "fángdōng"
+  },
+  {
+    "english": "give up",
+    "chinese": "放弃",
+    "pinyin": "fàngqì"
+  },
+  {
+    "english": "summer vacation",
+    "chinese": "放暑假",
+    "pinyin": "fàngshǔjià"
+  },
+  {
+    "english": "Relax",
+    "chinese": "放松",
+    "pinyin": "fàngsōng"
+  },
+  {
+    "english": "share (measure word)",
+    "chinese": "份",
+    "pinyin": "fèn"
+  },
+  {
+    "english": "rich",
+    "chinese": "丰富",
+    "pinyin": "fēngfù"
+  },
+  {
+    "english": "otherwise",
+    "chinese": "否则",
+    "pinyin": "fǒuzé"
+  },
+  {
+    "english": "accord with",
+    "chinese": "符合",
+    "pinyin": "fúhé"
+  },
+  {
+    "english": "rich",
+    "chinese": "富",
+    "pinyin": "fù"
+  },
+  {
+    "english": "pay",
+    "chinese": "付款",
+    "pinyin": "fùkuǎn"
+  },
+  {
+    "english": "father",
+    "chinese": "父亲",
+    "pinyin": "fùqīn"
+  },
+  {
+    "english": "To copy",
+    "chinese": "复印",
+    "pinyin": "fùyìn"
+  },
+  {
+    "english": "complex",
+    "chinese": "复杂",
+    "pinyin": "fùzá"
+  },
+  {
+    "english": "Be responsible for",
+    "chinese": "负责",
+    "pinyin": "fùzé"
+  },
+  {
+    "english": "change",
+    "chinese": "改变",
+    "pinyin": "gǎibiàn"
+  },
+  {
+    "english": "Cheers!",
+    "chinese": "干杯",
+    "pinyin": "gānbē"
+  },
+  {
+    "english": "catch up with",
+    "chinese": "赶",
+    "pinyin": "gǎn"
+  },
+  {
+    "english": "dare",
+    "chinese": "敢",
+    "pinyin": "gǎn"
+  },
+  {
+    "english": "Be moved",
+    "chinese": "感动",
+    "pinyin": "gǎndòng"
+  },
+  {
+    "english": "feel",
+    "chinese": "感觉",
+    "pinyin": "gǎnjué"
+  },
+  {
+    "english": "feeling",
+    "chinese": "感情",
+    "pinyin": "gǎnqíng"
+  },
+  {
+    "english": "Thank",
+    "chinese": "感谢",
+    "pinyin": "gǎnxiè"
+  },
+  {
+    "english": "dry",
+    "chinese": "干",
+    "pinyin": "gān"
+  },
+  {
+    "english": "just",
+    "chinese": "刚",
+    "pinyin": "gāng"
+  },
+  {
+    "english": "Expressway",
+    "chinese": "高速公路",
+    "pinyin": "gāosùgōnglù"
+  },
+  {
+    "english": "Arm",
+    "chinese": "胳膊",
+    "pinyin": "gēbo"
+  },
+  {
+    "english": "various",
+    "chinese": "各",
+    "pinyin": "gè"
+  },
+  {
+    "english": "kilometre",
+    "chinese": "公里",
+    "pinyin": "gōnglǐ"
+  },
+  {
+    "english": "wages",
+    "chinese": "工资",
+    "pinyin": "gōngzī"
+  },
+  {
+    "english": "Kungfu",
+    "chinese": "功夫",
+    "pinyin": "gōngfu"
+  },
+  {
+    "english": "common",
+    "chinese": "共同",
+    "pinyin": "gòngtóng"
+  },
+  {
+    "english": "enough",
+    "chinese": "够",
+    "pinyin": "gòu"
+  },
+  {
+    "english": "Shopping",
+    "chinese": "购物",
+    "pinyin": "gòuwù"
+  },
+  {
+    "english": "estimate",
+    "chinese": "估计",
+    "pinyin": "gūjì"
+  },
+  {
+    "english": "encourage",
+    "chinese": "鼓励",
+    "pinyin": "gǔlì"
+  },
+  {
+    "english": "customer",
+    "chinese": "顾客",
+    "pinyin": "gùkè"
+  },
+  {
+    "english": "deliberately",
+    "chinese": "故意",
+    "pinyin": "gùyì"
+  },
+  {
+    "english": "hang",
+    "chinese": "挂",
+    "pinyin": "guà"
+  },
+  {
+    "english": "key",
+    "chinese": "关键",
+    "pinyin": "guānjiàn"
+  },
+  {
+    "english": "Audience",
+    "chinese": "观众",
+    "pinyin": "guānzhòng"
+  },
+  {
+    "english": "Administration",
+    "chinese": "管理",
+    "pinyin": "guǎnlǐ"
+  },
+  {
+    "english": "light",
+    "chinese": "光",
+    "pinyin": "guāng"
+  },
+  {
+    "english": "Radio broadcast",
+    "chinese": "广播",
+    "pinyin": "guǎngbō"
+  },
+  {
+    "english": "Advertisement",
+    "chinese": "广告",
+    "pinyin": "guǎnggào"
+  },
+  {
+    "english": "Stroll",
+    "chinese": "逛",
+    "pinyin": "guàng"
+  },
+  {
+    "english": "Regulations",
+    "chinese": "规定",
+    "pinyin": "guīdìng"
+  },
+  {
+    "english": "international",
+    "chinese": "国际",
+    "pinyin": "guójì"
+  },
+  {
+    "english": "nationality",
+    "chinese": "国籍",
+    "pinyin": "guójí"
+  },
+  {
+    "english": "fruit juice",
+    "chinese": "果汁",
+    "pinyin": "guǒzhī"
+  },
+  {
+    "english": "process",
+    "chinese": "过程",
+    "pinyin": "guòchéng"
+  },
+  {
+    "english": "ocean",
+    "chinese": "海洋",
+    "pinyin": "hǎiyáng"
+  },
+  {
+    "english": "Shy",
+    "chinese": "害羞",
+    "pinyin": "hàixiū"
+  },
+  {
+    "english": "The winter vacation",
+    "chinese": "寒假",
+    "pinyin": "hánjià"
+  },
+  {
+    "english": "sweat",
+    "chinese": "汗",
+    "pinyin": "hàn"
+  },
+  {
+    "english": "flight",
+    "chinese": "航班",
+    "pinyin": "hángbān"
+  },
+  {
+    "english": "benefit",
+    "chinese": "好处",
+    "pinyin": "hǎochù"
+  },
+  {
+    "english": "seem",
+    "chinese": "好像",
+    "pinyin": "hǎoxiàng"
+  },
+  {
+    "english": "number",
+    "chinese": "号码",
+    "pinyin": "hàomǎ"
+  },
+  {
+    "english": "qualified",
+    "chinese": "合格",
+    "pinyin": "hégé"
+  },
+  {
+    "english": "appropriate",
+    "chinese": "合适",
+    "pinyin": "héshì"
+  },
+  {
+    "english": "Box",
+    "chinese": "盒子",
+    "pinyin": "hézi"
+  },
+  {
+    "english": "thick",
+    "chinese": "厚",
+    "pinyin": "hòu"
+  },
+  {
+    "english": "regret",
+    "chinese": "后悔",
+    "pinyin": "hòuhuǐ"
+  },
+  {
+    "english": "Nurse",
+    "chinese": "护士",
+    "pinyin": "hùshi"
+  },
+  {
+    "english": "Internet",
+    "chinese": "互联网",
+    "pinyin": "hùliánwǎng"
+  },
+  {
+    "english": "each other",
+    "chinese": "互相",
+    "pinyin": "hùxiāng"
+  },
+  {
+    "english": "doubt",
+    "chinese": "怀疑",
+    "pinyin": "huáiyí"
+  },
+  {
+    "english": "Memory",
+    "chinese": "回忆",
+    "pinyin": "huíyì"
+  },
+  {
+    "english": "activity",
+    "chinese": "活动",
+    "pinyin": "huódòng"
+  },
+  {
+    "english": "lively",
+    "chinese": "活泼",
+    "pinyin": "huópō"
+  },
+  {
+    "english": "fire",
+    "chinese": "火",
+    "pinyin": "huǒ"
+  },
+  {
+    "english": "Get",
+    "chinese": "获得",
+    "pinyin": "huòdé"
+  },
+  {
+    "english": "Basics",
+    "chinese": "基础",
+    "pinyin": "jīchǔ"
+  },
+  {
+    "english": "Excited",
+    "chinese": "激动",
+    "pinyin": "jīdòng"
+  },
+  {
+    "english": "positive",
+    "chinese": "积极",
+    "pinyin": "jījí"
+  },
+  {
+    "english": "accumulation",
+    "chinese": "积累",
+    "pinyin": "jīlě"
+  },
+  {
+    "english": "timely",
+    "chinese": "及时",
+    "pinyin": "jíshí"
+  },
+  {
+    "english": "even if",
+    "chinese": "即使",
+    "pinyin": "jíshǐ"
+  },
+  {
+    "english": "send",
+    "chinese": "寄",
+    "pinyin": "jì"
+  },
+  {
+    "english": "Reporter",
+    "chinese": "记者",
+    "pinyin": "jìzhě"
+  },
+  {
+    "english": "plan",
+    "chinese": "计划",
+    "pinyin": "jìhuà"
+  },
+  {
+    "english": "although",
+    "chinese": "既然",
+    "pinyin": "jìrán"
+  },
+  {
+    "english": "technology",
+    "chinese": "技术",
+    "pinyin": "jìshù"
+  },
+  {
+    "english": "Continue",
+    "chinese": "继续",
+    "pinyin": "jìxù"
+  },
+  {
+    "english": "furniture",
+    "chinese": "家具",
+    "pinyin": "jiājù"
+  },
+  {
+    "english": "overtime work",
+    "chinese": "加班",
+    "pinyin": "jiābān"
+  },
+  {
+    "english": "Gas station",
+    "chinese": "加油站",
+    "pinyin": "jiāyóuzhàn"
+  },
+  {
+    "english": "false",
+    "chinese": "假",
+    "pinyin": "jiǎ"
+  },
+  {
+    "english": "Price",
+    "chinese": "价格",
+    "pinyin": "jiàgé"
+  },
+  {
+    "english": "Insist",
+    "chinese": "坚持",
+    "pinyin": "jiānchí"
+  },
+  {
+    "english": "Reduce weight",
+    "chinese": "减肥",
+    "pinyin": "jiǎnfé"
+  },
+  {
+    "english": "reduce",
+    "chinese": "减少",
+    "pinyin": "jiǎnshǎo"
+  },
+  {
+    "english": "proposal",
+    "chinese": "建议",
+    "pinyin": "jiànyì"
+  },
+  {
+    "english": "future",
+    "chinese": "将来",
+    "pinyin": "jiānglá"
+  },
+  {
+    "english": "bonus",
+    "chinese": "奖金",
+    "pinyin": "jiǎngjīn"
+  },
+  {
+    "english": "reduce",
+    "chinese": "降低",
+    "pinyin": "jiàngdī"
+  },
+  {
+    "english": "land",
+    "chinese": "降落",
+    "pinyin": "jiàngluò"
+  },
+  {
+    "english": "hand over",
+    "chinese": "交",
+    "pinyin": "jiāo"
+  },
+  {
+    "english": "Communication",
+    "chinese": "交流",
+    "pinyin": "jiāoliú"
+  },
+  {
+    "english": "traffic",
+    "chinese": "交通",
+    "pinyin": "jiāotōng"
+  },
+  {
+    "english": "Suburb",
+    "chinese": "郊区",
+    "pinyin": "jiāoqū"
+  },
+  {
+    "english": "Proud",
+    "chinese": "骄傲",
+    "pinyin": "jiāo'ào"
+  },
+  {
+    "english": "Dumplings",
+    "chinese": "饺子",
+    "pinyin": "jiǎozi"
+  },
+  {
+    "english": "professor",
+    "chinese": "教授",
+    "pinyin": "jiàoshòu"
+  },
+  {
+    "english": "education",
+    "chinese": "教育",
+    "pinyin": "jiàoyù"
+  },
+  {
+    "english": "accept",
+    "chinese": "接受",
+    "pinyin": "jiēshòu"
+  },
+  {
+    "english": "Next",
+    "chinese": "接着",
+    "pinyin": "jiēzhe"
+  },
+  {
+    "english": "Result",
+    "chinese": "结果",
+    "pinyin": "jiéguǒ"
+  },
+  {
+    "english": "section, festival",
+    "chinese": "节",
+    "pinyin": "jié"
+  },
+  {
+    "english": "save",
+    "chinese": "节约",
+    "pinyin": "jiéyuē"
+  },
+  {
+    "english": "explain",
+    "chinese": "解释",
+    "pinyin": "jiěshì"
+  },
+  {
+    "english": "although",
+    "chinese": "尽管",
+    "pinyin": "jǐnguǎn"
+  },
+  {
+    "english": "Nervous",
+    "chinese": "紧张",
+    "pinyin": "jǐnzhāng"
+  },
+  {
+    "english": "in process of",
+    "chinese": "进行",
+    "pinyin": "jìnxíng"
+  },
+  {
+    "english": "prohibit",
+    "chinese": "禁止",
+    "pinyin": "jìnzhǐ"
+  },
+  {
+    "english": "Marvellous",
+    "chinese": "精彩",
+    "pinyin": "jīngcǎ"
+  },
+  {
+    "english": "Economics",
+    "chinese": "经济",
+    "pinyin": "jīngjì"
+  },
+  {
+    "english": "experience",
+    "chinese": "经历",
+    "pinyin": "jīnglì"
+  },
+  {
+    "english": "experience",
+    "chinese": "经验",
+    "pinyin": "jīngyàn"
+  },
+  {
+    "english": "Beijing opera",
+    "chinese": "京剧",
+    "pinyin": "jīngjù"
+  },
+  {
+    "english": "Policeman",
+    "chinese": "警察",
+    "pinyin": "jǐngchá"
+  },
+  {
+    "english": "scenery",
+    "chinese": "景色",
+    "pinyin": "jǐngsè"
+  },
+  {
+    "english": "Unexpectedly",
+    "chinese": "竟然",
+    "pinyin": "jìngrán"
+  },
+  {
+    "english": "compete",
+    "chinese": "竞争",
+    "pinyin": "jìngzhēng"
+  },
+  {
+    "english": "Mirror",
+    "chinese": "镜子",
+    "pinyin": "jìngzi"
+  },
+  {
+    "english": "exactly",
+    "chinese": "究竟",
+    "pinyin": "jiūjìng"
+  },
+  {
+    "english": "lift",
+    "chinese": "举",
+    "pinyin": "jǔ"
+  },
+  {
+    "english": "hold",
+    "chinese": "举办",
+    "pinyin": "jǔbàn"
+  },
+  {
+    "english": "hold",
+    "chinese": "举行",
+    "pinyin": "jǔxíng"
+  },
+  {
+    "english": "refuse",
+    "chinese": "拒绝",
+    "pinyin": "jùjué"
+  },
+  {
+    "english": "distance",
+    "chinese": "距离",
+    "pinyin": "jùlí"
+  },
+  {
+    "english": "Party",
+    "chinese": "聚会",
+    "pinyin": "jùhuì"
+  },
+  {
+    "english": "Make fun of",
+    "chinese": "开玩笑",
+    "pinyin": "kāiwánxiào"
+  },
+  {
+    "english": "Happy",
+    "chinese": "开心",
+    "pinyin": "kāixīn"
+  },
+  {
+    "english": "view",
+    "chinese": "看法",
+    "pinyin": "kànfǎ"
+  },
+  {
+    "english": "Consider",
+    "chinese": "考虑",
+    "pinyin": "kǎolǜ"
+  },
+  {
+    "english": "Roasted Duck",
+    "chinese": "烤鸭",
+    "pinyin": "kǎoyā"
+  },
+  {
+    "english": "Tree (measure word)",
+    "chinese": "棵",
+    "pinyin": "kē"
+  },
+  {
+    "english": "science",
+    "chinese": "科学",
+    "pinyin": "kēxué"
+  },
+  {
+    "english": "cough",
+    "chinese": "咳嗽",
+    "pinyin": "késou"
+  },
+  {
+    "english": "Poor",
+    "chinese": "可怜",
+    "pinyin": "kělián"
+  },
+  {
+    "english": "however",
+    "chinese": "可是",
+    "pinyin": "kěshì"
+  },
+  {
+    "english": "unfortunately",
+    "chinese": "可惜",
+    "pinyin": "kěxī"
+  },
+  {
+    "english": "A living room",
+    "chinese": "客厅",
+    "pinyin": "kètīng"
+  },
+  {
+    "english": "sure",
+    "chinese": "肯定",
+    "pinyin": "kěndìng"
+  },
+  {
+    "english": "empty",
+    "chinese": "空",
+    "pinyin": "kōng"
+  },
+  {
+    "english": "air",
+    "chinese": "空气",
+    "pinyin": "kōngqì"
+  },
+  {
+    "english": "I'm afraid",
+    "chinese": "恐怕",
+    "pinyin": "kǒngpà"
+  },
+  {
+    "english": "bitter",
+    "chinese": "苦",
+    "pinyin": "kǔ"
+  },
+  {
+    "english": "mineral water",
+    "chinese": "矿泉水",
+    "pinyin": "kuàngquánshuǐ"
+  },
+  {
+    "english": "sleepy",
+    "chinese": "困",
+    "pinyin": "kùn"
+  },
+  {
+    "english": "difficulty",
+    "chinese": "困难",
+    "pinyin": "kùnnan"
+  },
+  {
+    "english": "pull",
+    "chinese": "拉",
+    "pinyin": "lā"
+  },
+  {
+    "english": "Trash",
+    "chinese": "垃圾桶",
+    "pinyin": "lājītǒng"
+  },
+  {
+    "english": "spicy",
+    "chinese": "辣",
+    "pinyin": "là"
+  },
+  {
+    "english": "come from",
+    "chinese": "来自",
+    "pinyin": "láizì"
+  },
+  {
+    "english": "there isn't enough time",
+    "chinese": "来不及",
+    "pinyin": "láibují"
+  },
+  {
+    "english": "In time",
+    "chinese": "来得及",
+    "pinyin": "láidejí"
+  },
+  {
+    "english": "lazy",
+    "chinese": "懒",
+    "pinyin": "lǎn"
+  },
+  {
+    "english": "Waste",
+    "chinese": "浪费",
+    "pinyin": "làngfè"
+  },
+  {
+    "english": "romantic",
+    "chinese": "浪漫",
+    "pinyin": "làngmàn"
+  },
+  {
+    "english": "Tiger",
+    "chinese": "老虎",
+    "pinyin": "lǎohǔ"
+  },
+  {
+    "english": "calm down",
+    "chinese": "冷静",
+    "pinyin": "lěngjìng"
+  },
+  {
+    "english": "Haircut",
+    "chinese": "理发",
+    "pinyin": "lǐfà"
+  },
+  {
+    "english": "Understand",
+    "chinese": "理解",
+    "pinyin": "lǐjiě"
+  },
+  {
+    "english": "ideal",
+    "chinese": "理想",
+    "pinyin": "lǐxiǎng"
+  },
+  {
+    "english": "politeness",
+    "chinese": "礼貌",
+    "pinyin": "lǐmào"
+  },
+  {
+    "english": "Sunday",
+    "chinese": "礼拜天",
+    "pinyin": "lǐbàitiān"
+  },
+  {
+    "english": "Fierce",
+    "chinese": "厉害",
+    "pinyin": "lìhai"
+  },
+  {
+    "english": "Strength",
+    "chinese": "力气",
+    "pinyin": "lìqi"
+  },
+  {
+    "english": "for example",
+    "chinese": "例如",
+    "pinyin": "lìrú"
+  },
+  {
+    "english": "Two",
+    "chinese": "俩",
+    "pinyin": "liǎ"
+  },
+  {
+    "english": "even",
+    "chinese": "连",
+    "pinyin": "lián"
+  },
+  {
+    "english": "contact",
+    "chinese": "联系",
+    "pinyin": "liánxì"
+  },
+  {
+    "english": "Pleasantly cool",
+    "chinese": "凉快",
+    "pinyin": "liángkuai"
+  },
+  {
+    "english": "small change",
+    "chinese": "零钱",
+    "pinyin": "língqián"
+  },
+  {
+    "english": "in addition",
+    "chinese": "另外",
+    "pinyin": "lìngwà"
+  },
+  {
+    "english": "stay",
+    "chinese": "留",
+    "pinyin": "liú"
+  },
+  {
+    "english": "fluent",
+    "chinese": "流利",
+    "pinyin": "liúlì"
+  },
+  {
+    "english": "Popular",
+    "chinese": "流行",
+    "pinyin": "liúxíng"
+  },
+  {
+    "english": "chaos",
+    "chinese": "乱",
+    "pinyin": "luàn"
+  },
+  {
+    "english": "travel",
+    "chinese": "旅行",
+    "pinyin": "lǚxíng"
+  },
+  {
+    "english": "Lawyer",
+    "chinese": "律师",
+    "pinyin": "lǜshī"
+  },
+  {
+    "english": "trouble",
+    "chinese": "麻烦",
+    "pinyin": "máfan"
+  },
+  {
+    "english": "Careless",
+    "chinese": "马虎",
+    "pinyin": "mǎhu"
+  },
+  {
+    "english": "full",
+    "chinese": "满",
+    "pinyin": "mǎn"
+  },
+  {
+    "english": "hair",
+    "chinese": "毛",
+    "pinyin": "máo"
+  },
+  {
+    "english": "Towel",
+    "chinese": "毛巾",
+    "pinyin": "máojīn"
+  },
+  {
+    "english": "beautiful",
+    "chinese": "美丽",
+    "pinyin": "měilì"
+  },
+  {
+    "english": "dream",
+    "chinese": "梦",
+    "pinyin": "mèng"
+  },
+  {
+    "english": "Get lost",
+    "chinese": "迷路",
+    "pinyin": "mílù"
+  },
+  {
+    "english": "Password",
+    "chinese": "密码",
+    "pinyin": "mìmǎ"
+  },
+  {
+    "english": "Free of charge",
+    "chinese": "免费",
+    "pinyin": "miǎnfè"
+  },
+  {
+    "english": "second",
+    "chinese": "秒",
+    "pinyin": "miǎo"
+  },
+  {
+    "english": "Nation",
+    "chinese": "民族",
+    "pinyin": "mínzú"
+  },
+  {
+    "english": "mother",
+    "chinese": "母亲",
+    "pinyin": "mǔqīn"
+  },
+  {
+    "english": "objective",
+    "chinese": "目的",
+    "pinyin": "mùdì"
+  },
+  {
+    "english": "patience",
+    "chinese": "耐心",
+    "pinyin": "nàixīn"
+  },
+  {
+    "english": "could it be said ...",
+    "chinese": "难道",
+    "pinyin": "nándào"
+  },
+  {
+    "english": "Uncomfortable",
+    "chinese": "难受",
+    "pinyin": "nánshòu"
+  },
+  {
+    "english": "within",
+    "chinese": "内",
+    "pinyin": "nè"
+  },
+  {
+    "english": "content",
+    "chinese": "内容",
+    "pinyin": "nèiróng"
+  },
+  {
+    "english": "ability",
+    "chinese": "能力",
+    "pinyin": "nénglì"
+  },
+  {
+    "english": "Age",
+    "chinese": "年龄",
+    "pinyin": "niánlíng"
+  },
+  {
+    "english": "get, make",
+    "chinese": "弄",
+    "pinyin": "nòng"
+  },
+  {
+    "english": "warm",
+    "chinese": "暖和",
+    "pinyin": "nuǎnhuo"
+  },
+  {
+    "english": "occasionally",
+    "chinese": "偶尔",
+    "pinyin": "ǒu'ěr"
+  },
+  {
+    "english": "queue; stand in a line",
+    "chinese": "排队",
+    "pinyin": "páiduì"
+  },
+  {
+    "english": "array",
+    "chinese": "排列",
+    "pinyin": "páiliè"
+  },
+  {
+    "english": "judge",
+    "chinese": "判断",
+    "pinyin": "pànduàn"
+  },
+  {
+    "english": "accompany",
+    "chinese": "陪",
+    "pinyin": "pé"
+  },
+  {
+    "english": "criticism",
+    "chinese": "批评",
+    "pinyin": "pīpíng"
+  },
+  {
+    "english": "skin",
+    "chinese": "皮肤",
+    "pinyin": "pífū"
+  },
+  {
+    "english": "Bad temper",
+    "chinese": "脾气",
+    "pinyin": "píqi"
+  },
+  {
+    "english": "piece",
+    "chinese": "篇",
+    "pinyin": "piān"
+  },
+  {
+    "english": "fool",
+    "chinese": "骗",
+    "pinyin": "piàn"
+  },
+  {
+    "english": "Tennis",
+    "chinese": "乒乓球",
+    "pinyin": "pīngpāngqiú"
+  },
+  {
+    "english": "peacetime",
+    "chinese": "平时",
+    "pinyin": "píngshí"
+  },
+  {
+    "english": "broken",
+    "chinese": "破",
+    "pinyin": "pò"
+  },
+  {
+    "english": "Grape",
+    "chinese": "葡萄",
+    "pinyin": "pútao"
+  },
+  {
+    "english": "universal",
+    "chinese": "普遍",
+    "pinyin": "pǔbiàn"
+  },
+  {
+    "english": "Mandarin",
+    "chinese": "普通话",
+    "pinyin": "pǔtōnghuà"
+  },
+  {
+    "english": "Secondly",
+    "chinese": "其次",
+    "pinyin": "qícì"
+  },
+  {
+    "english": "among",
+    "chinese": "其中",
+    "pinyin": "qízhōng"
+  },
+  {
+    "english": "climate",
+    "chinese": "气候",
+    "pinyin": "qìhòu"
+  },
+  {
+    "english": "Must",
+    "chinese": "千万",
+    "pinyin": "qiānwàn"
+  },
+  {
+    "english": "visa",
+    "chinese": "签证",
+    "pinyin": "qiānzhèng"
+  },
+  {
+    "english": "knock",
+    "chinese": "敲",
+    "pinyin": "qiāo"
+  },
+  {
+    "english": "Bridge",
+    "chinese": "桥",
+    "pinyin": "qiáo"
+  },
+  {
+    "english": "Chocolates",
+    "chinese": "巧克力",
+    "pinyin": "qiǎokèlì"
+  },
+  {
+    "english": "Relative",
+    "chinese": "亲戚",
+    "pinyin": "qīnqi"
+  },
+  {
+    "english": "light",
+    "chinese": "轻",
+    "pinyin": "qīng"
+  },
+  {
+    "english": "Relaxed",
+    "chinese": "轻松",
+    "pinyin": "qīngsōng"
+  },
+  {
+    "english": "Situation",
+    "chinese": "情况",
+    "pinyin": "qíngkuàng"
+  },
+  {
+    "english": "poor",
+    "chinese": "穷",
+    "pinyin": "qióng"
+  },
+  {
+    "english": "Difference",
+    "chinese": "区别",
+    "pinyin": "qūbié"
+  },
+  {
+    "english": "take",
+    "chinese": "取",
+    "pinyin": "qǔ"
+  },
+  {
+    "english": "whole",
+    "chinese": "全部",
+    "pinyin": "quánbù"
+  },
+  {
+    "english": "shortcoming",
+    "chinese": "缺点",
+    "pinyin": "quēdiǎn"
+  },
+  {
+    "english": "Lack",
+    "chinese": "缺少",
+    "pinyin": "quēshǎo"
+  },
+  {
+    "english": "but",
+    "chinese": "却",
+    "pinyin": "què"
+  },
+  {
+    "english": "Exactly",
+    "chinese": "确实",
+    "pinyin": "quèshí"
+  },
+  {
+    "english": "however",
+    "chinese": "然而",
+    "pinyin": "rán'ér"
+  },
+  {
+    "english": "lively",
+    "chinese": "热闹",
+    "pinyin": "rènao"
+  },
+  {
+    "english": "whatever, any",
+    "chinese": "任何",
+    "pinyin": "rènhé"
+  },
+  {
+    "english": "task",
+    "chinese": "任务",
+    "pinyin": "rènwu"
+  },
+  {
+    "english": "throw",
+    "chinese": "扔",
+    "pinyin": "rēng"
+  },
+  {
+    "english": "still",
+    "chinese": "仍然",
+    "pinyin": "réngrán"
+  },
+  {
+    "english": "diary",
+    "chinese": "日记",
+    "pinyin": "rìjì"
+  },
+  {
+    "english": "Entrance",
+    "chinese": "入口",
+    "pinyin": "rùkǒu"
+  },
+  {
+    "english": "Take a walk",
+    "chinese": "散步",
+    "pinyin": "sànbù"
+  },
+  {
+    "english": "Forest",
+    "chinese": "森林",
+    "pinyin": "sēnlín"
+  },
+  {
+    "english": "Sofa",
+    "chinese": "沙发",
+    "pinyin": "shāfā"
+  },
+  {
+    "english": "discuss",
+    "chinese": "商量",
+    "pinyin": "shāngliang"
+  },
+  {
+    "english": "Sad",
+    "chinese": "伤心",
+    "pinyin": "shāngxīn"
+  },
+  {
+    "english": "slightly",
+    "chinese": "稍微",
+    "pinyin": "shāowē"
+  },
+  {
+    "english": "Spoon",
+    "chinese": "勺子",
+    "pinyin": "sháozi"
+  },
+  {
+    "english": "Sociology",
+    "chinese": "社会",
+    "pinyin": "shèhuì"
+  },
+  {
+    "english": "deep",
+    "chinese": "深",
+    "pinyin": "shēn"
+  },
+  {
+    "english": "Apply",
+    "chinese": "申请",
+    "pinyin": "shēnqǐng"
+  },
+  {
+    "english": "even",
+    "chinese": "甚至",
+    "pinyin": "shènzhì"
+  },
+  {
+    "english": "Life",
+    "chinese": "生活",
+    "pinyin": "shēnghuó"
+  },
+  {
+    "english": "life",
+    "chinese": "生命",
+    "pinyin": "shēngmìng"
+  },
+  {
+    "english": "business",
+    "chinese": "生意",
+    "pinyin": "shēngyi"
+  },
+  {
+    "english": "province",
+    "chinese": "省",
+    "pinyin": "shěng"
+  },
+  {
+    "english": "Left",
+    "chinese": "剩",
+    "pinyin": "shèng"
+  },
+  {
+    "english": "fail",
+    "chinese": "失败",
+    "pinyin": "shībà"
+  },
+  {
+    "english": "Disappointment",
+    "chinese": "失望",
+    "pinyin": "shīwàng"
+  },
+  {
+    "english": "Master worker",
+    "chinese": "师傅",
+    "pinyin": "shīfu"
+  },
+  {
+    "english": "very",
+    "chinese": "十分",
+    "pinyin": "shífēn"
+  },
+  {
+    "english": "Actual",
+    "chinese": "实际",
+    "pinyin": "shíjì"
+  },
+  {
+    "english": "really",
+    "chinese": "实在",
+    "pinyin": "shízà"
+  },
+  {
+    "english": "make",
+    "chinese": "使",
+    "pinyin": "shǐ"
+  },
+  {
+    "english": "Use",
+    "chinese": "使用",
+    "pinyin": "shǐyòng"
+  },
+  {
+    "english": "Whether",
+    "chinese": "是否",
+    "pinyin": "shìfǒu"
+  },
+  {
+    "english": "Fit",
+    "chinese": "适合",
+    "pinyin": "shìhé"
+  },
+  {
+    "english": "Adapt",
+    "chinese": "适应",
+    "pinyin": "shìyìng"
+  },
+  {
+    "english": "century",
+    "chinese": "世纪",
+    "pinyin": "shìjì"
+  },
+  {
+    "english": "collect",
+    "chinese": "收",
+    "pinyin": "shōu"
+  },
+  {
+    "english": "income",
+    "chinese": "收入",
+    "pinyin": "shōurù"
+  },
+  {
+    "english": "Tidy",
+    "chinese": "收拾",
+    "pinyin": "shōushi"
+  },
+  {
+    "english": "capital",
+    "chinese": "首都",
+    "pinyin": "shǒudū"
+  },
+  {
+    "english": "First",
+    "chinese": "首先",
+    "pinyin": "shǒuxiān"
+  },
+  {
+    "english": "Cannot bear sth",
+    "chinese": "受不了",
+    "pinyin": "shòubuliǎo"
+  },
+  {
+    "english": "Suffer",
+    "chinese": "受到",
+    "pinyin": "shòudào"
+  },
+  {
+    "english": "Salesperson",
+    "chinese": "售货员",
+    "pinyin": "shòuhuòyuán"
+  },
+  {
+    "english": "lose, fail",
+    "chinese": "输",
+    "pinyin": "shū"
+  },
+  {
+    "english": "be familiar with",
+    "chinese": "熟悉",
+    "pinyin": "shúxī"
+  },
+  {
+    "english": "Number",
+    "chinese": "数量",
+    "pinyin": "shùliàng"
+  },
+  {
+    "english": "number",
+    "chinese": "数字",
+    "pinyin": "shùzì"
+  },
+  {
+    "english": "Handsome",
+    "chinese": "帅",
+    "pinyin": "shuà"
+  },
+  {
+    "english": "Incidentally",
+    "chinese": "顺便",
+    "pinyin": "shùnbiàn"
+  },
+  {
+    "english": "smoothly",
+    "chinese": "顺利",
+    "pinyin": "shùnlì"
+  },
+  {
+    "english": "order",
+    "chinese": "顺序",
+    "pinyin": "shùnxù"
+  },
+  {
+    "english": "Explain",
+    "chinese": "说明",
+    "pinyin": "shuōmíng"
+  },
+  {
+    "english": "master",
+    "chinese": "硕士",
+    "pinyin": "shuòshì"
+  },
+  {
+    "english": "die",
+    "chinese": "死",
+    "pinyin": "sǐ"
+  },
+  {
+    "english": "speed",
+    "chinese": "速度",
+    "pinyin": "sùdù"
+  },
+  {
+    "english": "Plastic bag",
+    "chinese": "塑料袋",
+    "pinyin": "sùliàodà"
+  },
+  {
+    "english": "acid",
+    "chinese": "酸",
+    "pinyin": "suān"
+  },
+  {
+    "english": "casual",
+    "chinese": "随便",
+    "pinyin": "suíbiàn"
+  },
+  {
+    "english": "along with",
+    "chinese": "随着",
+    "pinyin": "suízhe"
+  },
+  {
+    "english": "Grandson",
+    "chinese": "孙子",
+    "pinyin": "sūnzi"
+  },
+  {
+    "english": "All",
+    "chinese": "所有",
+    "pinyin": "suǒyǒu"
+  },
+  {
+    "english": "platform",
+    "chinese": "台",
+    "pinyin": "tá"
+  },
+  {
+    "english": "Lift",
+    "chinese": "抬",
+    "pinyin": "tá"
+  },
+  {
+    "english": "attitude",
+    "chinese": "态度",
+    "pinyin": "tàidu"
+  },
+  {
+    "english": "talk",
+    "chinese": "谈",
+    "pinyin": "tán"
+  },
+  {
+    "english": "Play the piano",
+    "chinese": "弹钢琴",
+    "pinyin": "tángāngqín"
+  },
+  {
+    "english": "soup",
+    "chinese": "汤",
+    "pinyin": "tāng"
+  },
+  {
+    "english": "sugar",
+    "chinese": "糖",
+    "pinyin": "táng"
+  },
+  {
+    "english": "lie",
+    "chinese": "躺",
+    "pinyin": "tǎng"
+  },
+  {
+    "english": "Trip",
+    "chinese": "趟",
+    "pinyin": "tàng"
+  },
+  {
+    "english": "discuss",
+    "chinese": "讨论",
+    "pinyin": "tǎolùn"
+  },
+  {
+    "english": "Hate",
+    "chinese": "讨厌",
+    "pinyin": "tǎoyàn"
+  },
+  {
+    "english": "Characteristic",
+    "chinese": "特点",
+    "pinyin": "tèdiǎn"
+  },
+  {
+    "english": "carry",
+    "chinese": "提",
+    "pinyin": "tí"
+  },
+  {
+    "english": "provide",
+    "chinese": "提供",
+    "pinyin": "tígōng"
+  },
+  {
+    "english": "in advance",
+    "chinese": "提前",
+    "pinyin": "tíqián"
+  },
+  {
+    "english": "remind",
+    "chinese": "提醒",
+    "pinyin": "tíxǐng"
+  },
+  {
+    "english": "Fill in the blanks",
+    "chinese": "填空",
+    "pinyin": "tiánkòng"
+  },
+  {
+    "english": "condition",
+    "chinese": "条件",
+    "pinyin": "tiáojiàn"
+  },
+  {
+    "english": "Stop",
+    "chinese": "停",
+    "pinyin": "tíng"
+  },
+  {
+    "english": "quite",
+    "chinese": "挺",
+    "pinyin": "tǐng"
+  },
+  {
+    "english": "through",
+    "chinese": "通过",
+    "pinyin": "tōngguò"
+  },
+  {
+    "english": "notice",
+    "chinese": "通知",
+    "pinyin": "tōngzhī"
+  },
+  {
+    "english": "meanwhile",
+    "chinese": "同时",
+    "pinyin": "tóngshí"
+  },
+  {
+    "english": "Sympathy",
+    "chinese": "同情",
+    "pinyin": "tóngqíng"
+  },
+  {
+    "english": "push",
+    "chinese": "推",
+    "pinyin": "tuī"
+  },
+  {
+    "english": "delay",
+    "chinese": "推迟",
+    "pinyin": "tuīchí"
+  },
+  {
+    "english": "take off",
+    "chinese": "脱",
+    "pinyin": "tuō"
+  },
+  {
+    "english": "Socks",
+    "chinese": "袜子",
+    "pinyin": "wàzi"
+  },
+  {
+    "english": "completely",
+    "chinese": "完全",
+    "pinyin": "wánquán"
+  },
+  {
+    "english": "Often",
+    "chinese": "往往",
+    "pinyin": "wǎngwǎng"
+  },
+  {
+    "english": "Tennis",
+    "chinese": "网球",
+    "pinyin": "wǎngqiú"
+  },
+  {
+    "english": "website",
+    "chinese": "网站",
+    "pinyin": "wǎngzhàn"
+  },
+  {
+    "english": "danger",
+    "chinese": "危险",
+    "pinyin": "wēixiǎn"
+  },
+  {
+    "english": "taste",
+    "chinese": "味道",
+    "pinyin": "wèidào"
+  },
+  {
+    "english": "toilet",
+    "chinese": "卫生间",
+    "pinyin": "wèishēngjiān"
+  },
+  {
+    "english": "temperature",
+    "chinese": "温度",
+    "pinyin": "wēndù"
+  },
+  {
+    "english": "Article",
+    "chinese": "文章",
+    "pinyin": "wénzhāng"
+  },
+  {
+    "english": "contaminated",
+    "chinese": "污染",
+    "pinyin": "wūrǎn"
+  },
+  {
+    "english": "nothing",
+    "chinese": "无",
+    "pinyin": "wú"
+  },
+  {
+    "english": "Boring",
+    "chinese": "无聊",
+    "pinyin": "wúliáo"
+  },
+  {
+    "english": "no matter",
+    "chinese": "无论",
+    "pinyin": "wúlùn"
+  },
+  {
+    "english": "Misunderstanding",
+    "chinese": "误会",
+    "pinyin": "wùhuì"
+  },
+  {
+    "english": "Tomato",
+    "chinese": "西红柿",
+    "pinyin": "xīhóngshì"
+  },
+  {
+    "english": "Attract",
+    "chinese": "吸引",
+    "pinyin": "xīyǐn"
+  },
+  {
+    "english": "salty",
+    "chinese": "咸",
+    "pinyin": "xián"
+  },
+  {
+    "english": "cash",
+    "chinese": "现金",
+    "pinyin": "xiànjīn"
+  },
+  {
+    "english": "Envy",
+    "chinese": "羡慕",
+    "pinyin": "xiànmù"
+  },
+  {
+    "english": "fragrant",
+    "chinese": "香",
+    "pinyin": "xiāng"
+  },
+  {
+    "english": "Contrary",
+    "chinese": "相反",
+    "pinyin": "xiāngfǎn"
+  },
+  {
+    "english": "identical",
+    "chinese": "相同",
+    "pinyin": "xiāngtóng"
+  },
+  {
+    "english": "detailed",
+    "chinese": "详细",
+    "pinyin": "xiángxì"
+  },
+  {
+    "english": "ring",
+    "chinese": "响",
+    "pinyin": "xiǎng"
+  },
+  {
+    "english": "rubber",
+    "chinese": "橡皮",
+    "pinyin": "xiàngpí"
+  },
+  {
+    "english": "message",
+    "chinese": "消息",
+    "pinyin": "xiāoxi"
+  },
+  {
+    "english": "snack",
+    "chinese": "小吃",
+    "pinyin": "xiǎochī"
+  },
+  {
+    "english": "Young fellow",
+    "chinese": "小伙子",
+    "pinyin": "xiǎohuǒzi"
+  },
+  {
+    "english": "Novel",
+    "chinese": "小说",
+    "pinyin": "xiǎoshuō"
+  },
+  {
+    "english": "joke",
+    "chinese": "笑话",
+    "pinyin": "xiàohua"
+  },
+  {
+    "english": "Effect",
+    "chinese": "效果",
+    "pinyin": "xiàoguǒ"
+  },
+  {
+    "english": "hard",
+    "chinese": "辛苦",
+    "pinyin": "xīnkǔ"
+  },
+  {
+    "english": "mood",
+    "chinese": "心情",
+    "pinyin": "xīnqíng"
+  },
+  {
+    "english": "envelope",
+    "chinese": "信封",
+    "pinyin": "xìnfēng"
+  },
+  {
+    "english": "information",
+    "chinese": "信息",
+    "pinyin": "xìnxī"
+  },
+  {
+    "english": "confidence",
+    "chinese": "信心",
+    "pinyin": "xìnxīn"
+  },
+  {
+    "english": "Excitement",
+    "chinese": "兴奋",
+    "pinyin": "xīngfèn"
+  },
+  {
+    "english": "'s ok",
+    "chinese": "行",
+    "pinyin": "xíng"
+  },
+  {
+    "english": "wake up",
+    "chinese": "醒",
+    "pinyin": "xǐng"
+  },
+  {
+    "english": "Gender",
+    "chinese": "性别",
+    "pinyin": "xìngbié"
+  },
+  {
+    "english": "character",
+    "chinese": "性格",
+    "pinyin": "xìnggé"
+  },
+  {
+    "english": "happiness",
+    "chinese": "幸福",
+    "pinyin": "xìngfú"
+  },
+  {
+    "english": "repair",
+    "chinese": "修理",
+    "pinyin": "xiūlǐ"
+  },
+  {
+    "english": "many",
+    "chinese": "许多",
+    "pinyin": "xǔduō"
+  },
+  {
+    "english": "Semester",
+    "chinese": "学期",
+    "pinyin": "xuéqī"
+  },
+  {
+    "english": "pressure",
+    "chinese": "压力",
+    "pinyin": "yālì"
+  },
+  {
+    "english": "toothpaste",
+    "chinese": "牙膏",
+    "pinyin": "yágāo"
+  },
+  {
+    "english": "Asia",
+    "chinese": "亚洲",
+    "pinyin": "yàzhōu"
+  },
+  {
+    "english": "ah",
+    "chinese": "呀",
+    "pinyin": "ya"
+  },
+  {
+    "english": "salt",
+    "chinese": "盐",
+    "pinyin": "yán"
+  },
+  {
+    "english": "strict",
+    "chinese": "严格",
+    "pinyin": "yángé"
+  },
+  {
+    "english": "serious",
+    "chinese": "严重",
+    "pinyin": "yánzhòng"
+  },
+  {
+    "english": "research",
+    "chinese": "研究",
+    "pinyin": "yánjiū"
+  },
+  {
+    "english": "show",
+    "chinese": "演出",
+    "pinyin": "yǎnchū"
+  },
+  {
+    "english": "performer, actor",
+    "chinese": "演员",
+    "pinyin": "yǎnyuán"
+  },
+  {
+    "english": "glasses",
+    "chinese": "眼镜",
+    "pinyin": "yǎnjìng"
+  },
+  {
+    "english": "Sunshine",
+    "chinese": "阳光",
+    "pinyin": "yángguāng"
+  },
+  {
+    "english": "Cultivate",
+    "chinese": "养成",
+    "pinyin": "yǎngchéng"
+  },
+  {
+    "english": "A look",
+    "chinese": "样子",
+    "pinyin": "yàngzi"
+  },
+  {
+    "english": "Invitation",
+    "chinese": "邀请",
+    "pinyin": "yāoqǐng"
+  },
+  {
+    "english": "If",
+    "chinese": "要是",
+    "pinyin": "yàoshi"
+  },
+  {
+    "english": "Key",
+    "chinese": "钥匙",
+    "pinyin": "yàoshi"
+  },
+  {
+    "english": "perhaps",
+    "chinese": "也许",
+    "pinyin": "yěxǔ"
+  },
+  {
+    "english": "page",
+    "chinese": "页",
+    "pinyin": "yè"
+  },
+  {
+    "english": "Leaf",
+    "chinese": "叶子",
+    "pinyin": "yèzi"
+  },
+  {
+    "english": "everything",
+    "chinese": "一切",
+    "pinyin": "yíqiè"
+  },
+  {
+    "english": "with",
+    "chinese": "以",
+    "pinyin": "yǐ"
+  },
+  {
+    "english": "Think",
+    "chinese": "以为",
+    "pinyin": "yǐwé"
+  },
+  {
+    "english": "Opinion",
+    "chinese": "意见",
+    "pinyin": "yìjiàn"
+  },
+  {
+    "english": "Art",
+    "chinese": "艺术",
+    "pinyin": "yìshù"
+  },
+  {
+    "english": "therefore",
+    "chinese": "因此",
+    "pinyin": "yīncǐ"
+  },
+  {
+    "english": "cause",
+    "chinese": "引起",
+    "pinyin": "yǐnqǐ"
+  },
+  {
+    "english": "impression",
+    "chinese": "印象",
+    "pinyin": "yìnxiàng"
+  },
+  {
+    "english": "Apply for",
+    "chinese": "应聘",
+    "pinyin": "yìngpìn"
+  },
+  {
+    "english": "win",
+    "chinese": "赢",
+    "pinyin": "yíng"
+  },
+  {
+    "english": "Brave",
+    "chinese": "勇敢",
+    "pinyin": "yǒnggǎn"
+  },
+  {
+    "english": "forever",
+    "chinese": "永远",
+    "pinyin": "yǒngyuǎn"
+  },
+  {
+    "english": "Advantage",
+    "chinese": "优点",
+    "pinyin": "yōudiǎn"
+  },
+  {
+    "english": "excellent",
+    "chinese": "优秀",
+    "pinyin": "yōuxiù"
+  },
+  {
+    "english": "Humor",
+    "chinese": "幽默",
+    "pinyin": "yōumò"
+  },
+  {
+    "english": "from",
+    "chinese": "由",
+    "pinyin": "yóu"
+  },
+  {
+    "english": "Because",
+    "chinese": "由于",
+    "pinyin": "yóuyú"
+  },
+  {
+    "english": "Post Office",
+    "chinese": "邮局",
+    "pinyin": "yóujú"
+  },
+  {
+    "english": "especially",
+    "chinese": "尤其",
+    "pinyin": "yóuqí"
+  },
+  {
+    "english": "interesting",
+    "chinese": "有趣",
+    "pinyin": "yǒuqù"
+  },
+  {
+    "english": "friendly",
+    "chinese": "友好",
+    "pinyin": "yǒuhǎo"
+  },
+  {
+    "english": "friendship",
+    "chinese": "友谊",
+    "pinyin": "yǒuyì"
+  },
+  {
+    "english": "Cheerful",
+    "chinese": "愉快",
+    "pinyin": "yúkuà"
+  },
+  {
+    "english": "Therefore",
+    "chinese": "于是",
+    "pinyin": "yúshì"
+  },
+  {
+    "english": "and",
+    "chinese": "与",
+    "pinyin": "yǔ"
+  },
+  {
+    "english": "grammar",
+    "chinese": "语法",
+    "pinyin": "yǔfǎ"
+  },
+  {
+    "english": "language",
+    "chinese": "语言",
+    "pinyin": "yǔyán"
+  },
+  {
+    "english": "Badminton",
+    "chinese": "羽毛球",
+    "pinyin": "yǔmáoqiú"
+  },
+  {
+    "english": "Preview",
+    "chinese": "预习",
+    "pinyin": "yùxí"
+  },
+  {
+    "english": "Original",
+    "chinese": "原来",
+    "pinyin": "yuánlá"
+  },
+  {
+    "english": "Forgive",
+    "chinese": "原谅",
+    "pinyin": "yuánliàng"
+  },
+  {
+    "english": "Reason",
+    "chinese": "原因",
+    "pinyin": "yuányīn"
+  },
+  {
+    "english": "Date",
+    "chinese": "约会",
+    "pinyin": "yuēhuì"
+  },
+  {
+    "english": "read",
+    "chinese": "阅读",
+    "pinyin": "yuèdú"
+  },
+  {
+    "english": "cloud",
+    "chinese": "云",
+    "pinyin": "yún"
+  },
+  {
+    "english": "allow",
+    "chinese": "允许",
+    "pinyin": "yǔnxǔ"
+  },
+  {
+    "english": "Magazine",
+    "chinese": "杂志",
+    "pinyin": "zázhì"
+  },
+  {
+    "english": "I",
+    "chinese": "咱们",
+    "pinyin": "zánmen"
+  },
+  {
+    "english": "temporary",
+    "chinese": "暂时",
+    "pinyin": "zànshí"
+  },
+  {
+    "english": "dirty",
+    "chinese": "脏",
+    "pinyin": "zāng"
+  },
+  {
+    "english": "responsibility",
+    "chinese": "责任",
+    "pinyin": "zérèn"
+  },
+  {
+    "english": "increase",
+    "chinese": "增加",
+    "pinyin": "zēngjiā"
+  },
+  {
+    "english": "line busy",
+    "chinese": "占线",
+    "pinyin": "zhànxiàn"
+  },
+  {
+    "english": "recruit",
+    "chinese": "招聘",
+    "pinyin": "zhāopìn"
+  },
+  {
+    "english": "reflect",
+    "chinese": "照",
+    "pinyin": "zhào"
+  },
+  {
+    "english": "real",
+    "chinese": "真正",
+    "pinyin": "zhēnzhèng"
+  },
+  {
+    "english": "Arrangement",
+    "chinese": "整理",
+    "pinyin": "zhěnglǐ"
+  },
+  {
+    "english": "normal",
+    "chinese": "正常",
+    "pinyin": "zhèngcháng"
+  },
+  {
+    "english": "Just right",
+    "chinese": "正好",
+    "pinyin": "zhènghǎo"
+  },
+  {
+    "english": "Correct",
+    "chinese": "正确",
+    "pinyin": "zhèngquè"
+  },
+  {
+    "english": "formal",
+    "chinese": "正式",
+    "pinyin": "zhèngshì"
+  },
+  {
+    "english": "Prove",
+    "chinese": "证明",
+    "pinyin": "zhèngmíng"
+  },
+  {
+    "english": "of",
+    "chinese": "之",
+    "pinyin": "zhī"
+  },
+  {
+    "english": "Support",
+    "chinese": "支持",
+    "pinyin": "zhīchí"
+  },
+  {
+    "english": "knowledge",
+    "chinese": "知识",
+    "pinyin": "zhīshi"
+  },
+  {
+    "english": "Worth",
+    "chinese": "值得",
+    "pinyin": "zhídé"
+  },
+  {
+    "english": "direct",
+    "chinese": "直接",
+    "pinyin": "zhíjiē"
+  },
+  {
+    "english": "Botany, plant",
+    "chinese": "植物",
+    "pinyin": "zhíwù"
+  },
+  {
+    "english": "Occupation",
+    "chinese": "职业",
+    "pinyin": "zhíyè"
+  },
+  {
+    "english": "finger, to point",
+    "chinese": "指",
+    "pinyin": "zhǐ"
+  },
+  {
+    "english": "have to",
+    "chinese": "只好",
+    "pinyin": "zhǐhǎo"
+  },
+  {
+    "english": "as long as",
+    "chinese": "只要",
+    "pinyin": "zhǐyào"
+  },
+  {
+    "english": "quality",
+    "chinese": "质量",
+    "pinyin": "zhìliàng"
+  },
+  {
+    "english": "at least",
+    "chinese": "至少",
+    "pinyin": "zhìshǎo"
+  },
+  {
+    "english": "heavy",
+    "chinese": "重",
+    "pinyin": "zhòng"
+  },
+  {
+    "english": "A key",
+    "chinese": "重点",
+    "pinyin": "zhòngdiǎn"
+  },
+  {
+    "english": "importance, attach importance to",
+    "chinese": "重视",
+    "pinyin": "zhòngshì"
+  },
+  {
+    "english": "around",
+    "chinese": "周围",
+    "pinyin": "zhōuwé"
+  },
+  {
+    "english": "idea",
+    "chinese": "主意",
+    "pinyin": "zhǔyi"
+  },
+  {
+    "english": "Congratulate",
+    "chinese": "祝贺",
+    "pinyin": "zhùhè"
+  },
+  {
+    "english": "famous",
+    "chinese": "著名",
+    "pinyin": "zhùmíng"
+  },
+  {
+    "english": "specialized",
+    "chinese": "专门",
+    "pinyin": "zhuānmén"
+  },
+  {
+    "english": "major",
+    "chinese": "专业",
+    "pinyin": "zhuānyè"
+  },
+  {
+    "english": "turn",
+    "chinese": "转",
+    "pinyin": "zhuàn"
+  },
+  {
+    "english": "earn",
+    "chinese": "赚",
+    "pinyin": "zhuàn"
+  },
+  {
+    "english": "accuracy",
+    "chinese": "准确",
+    "pinyin": "zhǔnquè"
+  },
+  {
+    "english": "on time",
+    "chinese": "准时",
+    "pinyin": "zhǔnshí"
+  },
+  {
+    "english": "careful",
+    "chinese": "仔细",
+    "pinyin": "zǐxì"
+  },
+  {
+    "english": "natural",
+    "chinese": "自然",
+    "pinyin": "zìrán"
+  },
+  {
+    "english": "self-confidence",
+    "chinese": "自信",
+    "pinyin": "zìxìn"
+  },
+  {
+    "english": "summary",
+    "chinese": "总结",
+    "pinyin": "zǒngjié"
+  },
+  {
+    "english": "rent",
+    "chinese": "租",
+    "pinyin": "zū"
+  },
+  {
+    "english": "Best",
+    "chinese": "最好",
+    "pinyin": "zuìhǎo"
+  },
+  {
+    "english": "respect",
+    "chinese": "尊重",
+    "pinyin": "zūnzhòng"
+  },
+  {
+    "english": "About",
+    "chinese": "左右",
+    "pinyin": "zuǒyòu"
+  },
+  {
+    "english": "Seat",
+    "chinese": "座",
+    "pinyin": "zuò"
+  },
+  {
+    "english": "writer",
+    "chinese": "作家",
+    "pinyin": "zuòjiā"
+  },
+  {
+    "english": "seat",
+    "chinese": "座位",
+    "pinyin": "zuòwè"
+  },
+  {
+    "english": "Effect",
+    "chinese": "作用",
+    "pinyin": "zuòyòng"
+  },
+  {
+    "english": "author",
+    "chinese": "作者",
+    "pinyin": "zuòzhě"
+  }
+]
