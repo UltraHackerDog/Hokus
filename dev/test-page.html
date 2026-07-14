@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Hokus content-script test page</title>
+    <script>
+      // Configure the localStorage-backed settings fallback BEFORE the
+      // extension scripts load. Skipped when reloading via the test
+      // controls (?keep=1) so their patched settings survive.
+      if (!location.search.includes("keep=1")) {
+        localStorage.setItem(
+          "hokus-settings",
+          JSON.stringify({
+            extensionEnabled: true,
+            maxHskLevel: 3,
+            density: 100,
+            displayStyle: "highlight",
+            showPinyin: false,
+            showTooltip: true,
+            disabledSites: [],
+            knownWords: []
+          })
+        );
+      }
+      window.HOKUS_DATA_BASE = "../";
+    </script>
+    <style>
+      body { font-family: Georgia, serif; max-width: 720px; margin: 40px auto; line-height: 1.7; font-size: 17px; }
+      h1 { font-family: system-ui, sans-serif; }
+      code, pre { background: #f3f4f6; padding: 2px 5px; border-radius: 4px; }
+      .controls { font-family: system-ui, sans-serif; font-size: 13px; background: #eef2ff; padding: 10px 14px; border-radius: 8px; }
+    </style>
+  </head>
+  <body>
+    <div class="controls">
+      Test controls:
+      <button id="add-dynamic">Add dynamic paragraph</button>
+      <button id="to-level6">Reload at HSK 6</button>
+      <button id="to-pinyin">Reload with pinyin + 50% density</button>
+    </div>
+
+    <h1>My friend and the teacher</h1>
+    <p id="p1">
+      I love my friend. She is a teacher and she likes to drink tea in the
+      morning. Today the weather is very good, so we want to go to the
+      shop and buy some fruit — an apple for me and a watermelon for her.
+    </p>
+    <p id="p2">
+      My father and my mother live near the school. Every year they travel
+      to Beijing by airplane. They say the movie was good, but the
+      restaurant was too expensive. We will look for a cheap hotel instead.
+    </p>
+    <p id="p3">
+      Math check: a &lt; b and b &gt; c. Literal markup as text:
+      &lt;img src=x onerror="alert('xss')"&gt; and &lt;b&gt;not bold&lt;/b&gt;.
+      These must stay plain text after replacement.
+    </p>
+    <p>
+      Skipped areas: <code>the water in code stays English</code>, and inputs:
+      <input value="drink water" /> <button>eat rice</button>
+    </p>
+    <p contenteditable="true" style="border:1px dashed #cbd5e1; padding:6px">
+      Editable: this water and tea must not be replaced.
+    </p>
+
+    <script>
+      document.getElementById("add-dynamic").addEventListener("click", () => {
+        const p = document.createElement("p");
+        p.textContent =
+          "Dynamic content: my younger sister wants to eat noodles and " +
+          "drink milk at the restaurant near the hospital.";
+        document.body.appendChild(p);
+      });
+      function patchSettings(patch) {
+        const cur = JSON.parse(localStorage.getItem("hokus-settings") || "{}");
+        localStorage.setItem("hokus-settings", JSON.stringify(Object.assign(cur, patch)));
+        location.href = location.pathname + "?keep=1";
+      }
+      document.getElementById("to-level6").addEventListener("click", () =>
+        patchSettings({ maxHskLevel: 6, showPinyin: false, density: 100 })
+      );
+      document.getElementById("to-pinyin").addEventListener("click", () =>
+        patchSettings({ maxHskLevel: 3, showPinyin: true, density: 50 })
+      );
+    </script>
+
+    <script src="../words.js"></script>
+    <script src="../content-script.js"></script>
+  </body>
+</html>

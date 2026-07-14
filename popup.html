@@ -2,76 +2,146 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>Hokus – HSK Word List</title>
+    <title>Hokus – Learn Chinese while browsing</title>
     <link rel="stylesheet" href="popup.css" />
   </head>
   <body>
     <div id="app">
-      <div class="header-row">
-        <h1>Hokus</h1>
-        <label class="toggle-wrap">
+      <header class="header-row">
+        <div class="brand">
+          <img src="icons/icon48.png" alt="" width="26" height="26" />
+          <h1>Hokus</h1>
+          <span class="brand-sub">learn Chinese while browsing</span>
+        </div>
+        <label class="toggle-wrap" title="Turn page replacements on or off everywhere">
           <span class="toggle-label" id="toggle-label">On</span>
           <input type="checkbox" id="extension-enabled" checked />
           <span class="toggle-slider"></span>
         </label>
-      </div>
-      <p class="subtitle">
-        Choose how many HSK levels to use on pages, then hover words in the list
-        to see the Chinese and pinyin.
-      </p>
-      <div id="controls">
-        <label class="control">
-          <span class="control-label">Page replacements</span>
-          <select id="page-level">
-            <option value="1">Up to HSK 1</option>
-            <option value="2">Up to HSK 2</option>
-            <option value="3">Up to HSK 3</option>
-            <option value="4">Up to HSK 4</option>
-            <option value="5">Up to HSK 5</option>
-            <option value="6">Up to HSK 6</option>
-          </select>
-        </label>
-        <label class="control">
-          <span class="control-label">Word list</span>
-          <div id="list-levels" class="level-checkboxes">
-            <label>
-              <input type="checkbox" value="1" checked />
-              HSK 1
-            </label>
-            <label>
-              <input type="checkbox" value="2" />
-              HSK 2
-            </label>
-            <label>
-              <input type="checkbox" value="3" />
-              HSK 3
-            </label>
-            <label>
-              <input type="checkbox" value="4" />
-              HSK 4
-            </label>
-            <label>
-              <input type="checkbox" value="5" />
-              HSK 5
-            </label>
-            <label>
-              <input type="checkbox" value="6" />
-              HSK 6
-            </label>
+      </header>
+
+      <nav id="tabs">
+        <button class="tab active" data-tab="words">Words</button>
+        <button class="tab" data-tab="settings">Settings</button>
+        <button class="tab" data-tab="stats">Stats</button>
+      </nav>
+
+      <!-- ============ WORDS ============ -->
+      <section class="panel active" id="panel-words">
+        <div class="words-toolbar">
+          <input
+            type="search"
+            id="word-search"
+            placeholder="Search English, pinyin or 汉字…"
+            autocomplete="off"
+          />
+          <div id="level-chips" class="level-chips" title="Filter list by HSK level">
+            <button class="chip l1" data-level="1">1</button>
+            <button class="chip l2" data-level="2">2</button>
+            <button class="chip l3" data-level="3">3</button>
+            <button class="chip l4" data-level="4">4</button>
+            <button class="chip l5" data-level="5">5</button>
+            <button class="chip l6" data-level="6">6</button>
           </div>
-        </label>
-      </div>
-      <div id="word-container">
-        <ul id="word-list"></ul>
-        <div id="details">
-          <div id="details-chinese">Hover a word to see details</div>
-          <div id="details-pinyin"></div>
-          <div id="details-english"></div>
+          <select id="known-filter" title="Filter by learning status">
+            <option value="all">All</option>
+            <option value="unknown">Learning</option>
+            <option value="known">Known</option>
+          </select>
         </div>
-      </div>
+        <ul id="word-list" tabindex="0"></ul>
+        <div class="words-footer">
+          <span id="word-count"></span>
+          <span class="hint">Click 汉字 to hear it · ★ marks a word as known</span>
+        </div>
+      </section>
+
+      <!-- ============ SETTINGS ============ -->
+      <section class="panel" id="panel-settings">
+        <div class="settings-grid">
+          <fieldset>
+            <legend>Page immersion</legend>
+            <label class="setting-row">
+              <span>Replace words up to</span>
+              <select id="page-level">
+                <option value="1">HSK 1</option>
+                <option value="2">HSK 2</option>
+                <option value="3">HSK 3</option>
+                <option value="4">HSK 4</option>
+                <option value="5">HSK 5</option>
+                <option value="6">HSK 6</option>
+              </select>
+            </label>
+            <label class="setting-row">
+              <span>Intensity <em id="density-value">100%</em></span>
+              <input type="range" id="density" min="10" max="100" step="10" value="100" />
+            </label>
+            <label class="setting-row">
+              <span>Word style</span>
+              <select id="display-style">
+                <option value="highlight">Highlighted</option>
+                <option value="underline">Underlined</option>
+                <option value="plain">Invisible (no styling)</option>
+              </select>
+            </label>
+            <label class="setting-check">
+              <input type="checkbox" id="show-pinyin" />
+              <span>Show pinyin above words</span>
+            </label>
+            <label class="setting-check">
+              <input type="checkbox" id="show-tooltip" checked />
+              <span>Show tooltip on hover</span>
+            </label>
+          </fieldset>
+
+          <fieldset id="site-fieldset">
+            <legend>This site</legend>
+            <div class="setting-row">
+              <span id="current-host" class="host-name">–</span>
+              <button id="site-toggle" class="btn">Disable here</button>
+            </div>
+            <div id="disabled-sites"></div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Your data</legend>
+            <div class="setting-row">
+              <span><b id="known-count">0</b> words marked as known</span>
+              <button id="clear-known" class="btn btn-danger">Clear</button>
+            </div>
+            <div class="setting-row">
+              <span>Reading statistics</span>
+              <button id="reset-stats" class="btn btn-danger">Reset</button>
+            </div>
+            <p class="fine-print">
+              Changes apply to open tabs instantly – no reload needed.
+              Everything is stored locally / in your Chrome profile. No tracking.
+            </p>
+          </fieldset>
+        </div>
+      </section>
+
+      <!-- ============ STATS ============ -->
+      <section class="panel" id="panel-stats">
+        <div class="stat-tiles">
+          <div class="stat-tile">
+            <div class="stat-number" id="stat-total">0</div>
+            <div class="stat-caption">words replaced</div>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-number" id="stat-pages">0</div>
+            <div class="stat-caption">pages read</div>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-number" id="stat-known">0</div>
+            <div class="stat-caption">words known</div>
+          </div>
+        </div>
+        <h2 class="stats-heading">Replacements by level</h2>
+        <div id="level-bars"></div>
+      </section>
     </div>
     <script src="words.js"></script>
     <script src="popup.js"></script>
   </body>
-  </html>
-
+</html>

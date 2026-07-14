@@ -2,17 +2,12 @@
   {
     "english": "alas",
     "chinese": "唉",
-    "pinyin": "ā"
-  },
-  {
-    "english": "",
-    "chinese": "爱心",
-    "pinyin": "àixīn"
+    "pinyin": "āi"
   },
   {
     "english": "comfort",
     "chinese": "安慰",
-    "pinyin": "ānwè"
+    "pinyin": "ānwèi"
   },
   {
     "english": "bank",
@@ -187,7 +182,7 @@
   {
     "english": "step on",
     "chinese": "踩",
-    "pinyin": "cǎ"
+    "pinyin": "cǎi"
   },
   {
     "english": "take, adopt",
@@ -217,7 +212,7 @@
   {
     "english": "Remove",
     "chinese": "拆",
-    "pinyin": "chā"
+    "pinyin": "chāi"
   },
   {
     "english": "produce",
@@ -357,7 +352,7 @@
   {
     "english": "Unless",
     "chinese": "除非",
-    "pinyin": "chúfē"
+    "pinyin": "chúfēi"
   },
   {
     "english": "the New Year’s Eve",
@@ -392,7 +387,7 @@
   {
     "english": "in addition",
     "chinese": "此外",
-    "pinyin": "cǐwà"
+    "pinyin": "cǐwài"
   },
   {
     "english": "secondary",
@@ -467,7 +462,7 @@
   {
     "english": "Company",
     "chinese": "单位",
-    "pinyin": "dānwè"
+    "pinyin": "dānwèi"
   },
   {
     "english": "To serve as",
@@ -487,7 +482,7 @@
   {
     "english": "fall on evil days",
     "chinese": "倒霉",
-    "pinyin": "dǎomé"
+    "pinyin": "dǎoméi"
   },
   {
     "english": "truth",
@@ -572,7 +567,7 @@
   {
     "english": "treat",
     "chinese": "对待",
-    "pinyin": "duìdà"
+    "pinyin": "duìdài"
   },
   {
     "english": "Opponent",
@@ -657,7 +652,7 @@
   {
     "english": "Range",
     "chinese": "范围",
-    "pinyin": "fànwé"
+    "pinyin": "fànwéi"
   },
   {
     "english": "programme",
@@ -672,7 +667,7 @@
   {
     "english": "Hinder",
     "chinese": "妨碍",
-    "pinyin": "fáng'à"
+    "pinyin": "fáng'ài"
   },
   {
     "english": "soap",
@@ -742,7 +737,7 @@
   {
     "english": "hurry up",
     "chinese": "赶快",
-    "pinyin": "gǎnkuà"
+    "pinyin": "gǎnkuài"
   },
   {
     "english": "work on a job",
@@ -778,11 +773,6 @@
     "english": "at all",
     "chinese": "根本",
     "pinyin": "gēnběn"
-  },
-  {
-    "english": "",
-    "chinese": "公开",
-    "pinyin": "gōngkā"
   },
   {
     "english": "fair",
@@ -827,7 +817,7 @@
   {
     "english": "Ancient",
     "chinese": "古代",
-    "pinyin": "gǔdà"
+    "pinyin": "gǔdài"
   },
   {
     "english": "applause",
@@ -842,7 +832,7 @@
   {
     "english": "behaved",
     "chinese": "乖",
-    "pinyin": "guā"
+    "pinyin": "guāi"
   },
   {
     "english": "no wonder",
@@ -1197,7 +1187,7 @@
   {
     "english": "teaching material",
     "chinese": "教材",
-    "pinyin": "jiàocá"
+    "pinyin": "jiàocái"
   },
   {
     "english": "lesson",
@@ -1207,7 +1197,7 @@
   {
     "english": "Reception",
     "chinese": "接待",
-    "pinyin": "jiēdà"
+    "pinyin": "jiēdài"
   },
   {
     "english": "strong",
@@ -1262,7 +1252,7 @@
   {
     "english": "as soon as possible",
     "chinese": "尽快",
-    "pinyin": "jǐnkuà"
+    "pinyin": "jǐnkuài"
   },
   {
     "english": "cautious",
@@ -1277,7 +1267,7 @@
   {
     "english": "Modern",
     "chinese": "近代",
-    "pinyin": "jìndà"
+    "pinyin": "jìndài"
   },
   {
     "english": "as far as possible",
@@ -1312,7 +1302,7 @@
   {
     "english": "Have, possess",
     "chinese": "具备",
-    "pinyin": "jùbè"
+    "pinyin": "jùbèi"
   },
   {
     "english": "huge",
@@ -1322,7 +1312,7 @@
   {
     "english": "Finals",
     "chinese": "决赛",
-    "pinyin": "juésà"
+    "pinyin": "juésài"
   },
   {
     "english": "Absolutely",
@@ -1382,7 +1372,7 @@
   {
     "english": "Flavor",
     "chinese": "口味",
-    "pinyin": "kǒuwè"
+    "pinyin": "kǒuwèi"
   },
   {
     "english": "boast, praise",
@@ -6508,5 +6498,5 @@
     "english": "public; make public",
     "chinese": "公开",
     "pinyin": "gōngkāi"
-  }  
+  }
 ]

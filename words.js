@@ -39,6 +39,7 @@ const HSK1_WORDS = [
   { english: "yuan (piece)", chinese: "块", pinyin: "kuài" },
   { english: "not", chinese: "不", pinyin: "bù" },
   { english: "not (have)", chinese: "没", pinyin: "méi" },
+  { english: "not have", chinese: "没有", pinyin: "méiyǒu" },
   { english: "very", chinese: "很", pinyin: "hěn" },
   { english: "too", chinese: "太", pinyin: "tài" },
   { english: "all", chinese: "都", pinyin: "dōu" },
@@ -62,6 +63,7 @@ const HSK1_WORDS = [
   { english: "front", chinese: "前面", pinyin: "qiánmiàn" },
   { english: "behind", chinese: "后面", pinyin: "hòumiàn" },
   { english: "inside", chinese: "里面", pinyin: "lǐmiàn" },
+  { english: "in; inside", chinese: "里", pinyin: "lǐ" },
   { english: "today", chinese: "今天", pinyin: "jīntiān" },
   { english: "tomorrow", chinese: "明天", pinyin: "míngtiān" },
   { english: "yesterday", chinese: "昨天", pinyin: "zuótiān" },
@@ -79,7 +81,7 @@ const HSK1_WORDS = [
   { english: "father", chinese: "爸爸", pinyin: "bàba" },
   { english: "mother", chinese: "妈妈", pinyin: "māma" },
   { english: "son", chinese: "儿子", pinyin: "érzi" },
-  { english: "daughter", chinese: "女儿", pinyin: "nǚér" },
+  { english: "daughter", chinese: "女儿", pinyin: "nǚ'ér" },
   { english: "teacher", chinese: "老师", pinyin: "lǎoshī" },
   { english: "student", chinese: "学生", pinyin: "xuéshēng" },
   { english: "classmate", chinese: "同学", pinyin: "tóngxué" },
@@ -104,6 +106,8 @@ const HSK1_WORDS = [
   { english: "cat", chinese: "猫", pinyin: "māo" },
   { english: "dog", chinese: "狗", pinyin: "gǒu" },
   { english: "thing", chinese: "东西", pinyin: "dōngxi" },
+  { english: "person", chinese: "人", pinyin: "rén" },
+  { english: "clothes", chinese: "衣服", pinyin: "yīfu" },
   { english: "name", chinese: "名字", pinyin: "míngzi" },
   { english: "book", chinese: "书", pinyin: "shū" },
   { english: "Chinese language", chinese: "汉语", pinyin: "hànyǔ" },
@@ -183,8 +187,10 @@ const HSK2_WORDS = [
   { english: "together", chinese: "一起", pinyin: "yìqǐ" },
   { english: "again", chinese: "再", pinyin: "zài" },
   { english: "then, right away", chinese: "就", pinyin: "jiù" },
-  { english: "because...so...", chinese: "因为……所以……", pinyin: "yīnwèi…suǒyǐ…" },
-  { english: "although...but...", chinese: "虽然……但是……", pinyin: "suīrán…dànshì…" },
+  { english: "because", chinese: "因为", pinyin: "yīnwèi" },
+  { english: "so; therefore", chinese: "所以", pinyin: "suǒyǐ" },
+  { english: "although", chinese: "虽然", pinyin: "suīrán" },
+  { english: "but", chinese: "但是", pinyin: "dànshì" },
   { english: "from", chinese: "从", pinyin: "cóng" },
   { english: "compared with", chinese: "比", pinyin: "bǐ" },
   { english: "towards", chinese: "往", pinyin: "wǎng" },
@@ -246,7 +252,7 @@ const HSK2_WORDS = [
   { english: "noodles", chinese: "面条", pinyin: "miàntiáo" },
   { english: "train station", chinese: "火车站", pinyin: "huǒchēzhàn" },
   { english: "company", chinese: "公司", pinyin: "gōngsī" },
-  { english: "hotel", chinese: "宾馆", pinyin: "bīngguǎn" },
+  { english: "hotel", chinese: "宾馆", pinyin: "bīnguǎn" },
   { english: "talk", chinese: "说话", pinyin: "shuōhuà" },
   { english: "sell", chinese: "卖", pinyin: "mài" },
   { english: "ask", chinese: "问", pinyin: "wèn" },
@@ -308,8 +314,7 @@ const HSK2_WORDS = [
   { english: "wrong", chinese: "错", pinyin: "cuò" },
   { english: "happy", chinese: "快乐", pinyin: "kuàilè" },
   { english: "correct", chinese: "对", pinyin: "duì" },
-  { english: "kilogram", chinese: "公斤", pinyin: "gōngjīn" },
-  { english: "inside", chinese: "里", pinyin: "lǐ" }
+  { english: "pencil", chinese: "铅笔", pinyin: "qiānbǐ" }
 ];
 
 // --- HSK 3 ---
@@ -374,7 +379,8 @@ const HSK3_WORDS = [
   { english: "exercise", chinese: "锻炼", pinyin: "duànliàn" },
   { english: "how (exclamatory)", chinese: "多么", pinyin: "duōme" },
   { english: "hungry", chinese: "饿", pinyin: "è" },
-  { english: "not only...but also...", chinese: "不但……而且……", pinyin: "búdàn…érqiě…" },
+  { english: "not only", chinese: "不但", pinyin: "búdàn" },
+  { english: "but also; moreover", chinese: "而且", pinyin: "érqiě" },
   { english: "ear", chinese: "耳朵", pinyin: "ěrduo" },
   { english: "send out", chinese: "发", pinyin: "fā" },
   { english: "have a fever", chinese: "发烧", pinyin: "fāshāo" },
@@ -598,7 +604,8 @@ const HSK3_WORDS = [
   { english: "camera", chinese: "照相机", pinyin: "zhàoxiàngjī" },
   { english: "MW for animals", chinese: "只", pinyin: "zhī" },
   { english: "only", chinese: "只", pinyin: "zhǐ" },
-  { english: "only if...then...", chinese: "只有……才……", pinyin: "zhǐyǒu…cái…" },
+  { english: "only if", chinese: "只有", pinyin: "zhǐyǒu" },
+  { english: "only then; not until", chinese: "才", pinyin: "cái" },
   { english: "Chinese language", chinese: "中文", pinyin: "zhōngwén" },
   { english: "middle", chinese: "中间", pinyin: "zhōngjiān" },
   { english: "finally", chinese: "终于", pinyin: "zhōngyú" },
@@ -664,7 +671,12 @@ function loadHSKLevel(level) {
     typeof chrome !== "undefined" &&
     chrome.runtime &&
     typeof chrome.runtime.getURL === "function";
-  const url = hasChrome ? chrome.runtime.getURL(filename) : filename;
+  // Outside the extension (dev test page), allow overriding the base path.
+  const base =
+    !hasChrome && typeof window !== "undefined" && window.HOKUS_DATA_BASE
+      ? window.HOKUS_DATA_BASE
+      : "";
+  const url = hasChrome ? chrome.runtime.getURL(filename) : base + filename;
 
   hskLoadPromises[level] = fetch(url)
     .then((resp) => resp.json())
@@ -695,8 +707,157 @@ function loadHSKLevelsUpTo(level) {
   return Promise.all(tasks);
 }
 
+// Live view of all levels (4–6 arrays are swapped in after loading).
+function getHSKLevels() {
+  return {
+    1: HSK1_WORDS,
+    2: HSK2_WORDS,
+    3: HSK3_WORDS,
+    4: HSK4_WORDS,
+    5: HSK5_WORDS,
+    6: HSK6_WORDS
+  };
+}
+
+// --- Match-term derivation -------------------------------------------------
+// The `english` field is a dictionary gloss ("do; make", "rain (verb)",
+// "classifier (general)"). To decide what to replace on a page we derive
+// clean, matchable terms: strip parentheticals, split multi-glosses, and
+// drop grammar descriptions that never occur as normal prose.
+const GLOSS_STOP_RE =
+  /\b(particle|classifier|measure word|mw|marker|aspect|structural|auxiliary|interjection|onomatopoei|prefix|suffix|surname)\b/i;
+
+function deriveMatchTerms(english) {
+  if (typeof english !== "string") return [];
+  const stripped = english.replace(/[（(][^）)]*[）)]/g, " ");
+  return stripped
+    .split(/[;,，；/]| or /i)
+    .map((t) => t.replace(/\s+/g, " ").trim().toLowerCase())
+    .filter((t) => {
+      if (!t) return false;
+      if (t.length === 1 && t !== "i") return false;
+      if (GLOSS_STOP_RE.test(t)) return false;
+      if (!/^[a-z][a-z' .-]*$/.test(t)) return false;
+      if (t.split(" ").length > 5) return false;
+      return true;
+    });
+}
+
+// --- Settings / storage adapter --------------------------------------------
+// chrome.storage.sync when running as an extension, localStorage otherwise
+// (so the popup and the dev test page work when opened as plain web pages).
+const DEFAULT_SETTINGS = {
+  extensionEnabled: true,
+  maxHskLevel: 1,
+  listLevels: [1],
+  density: 100,
+  displayStyle: "highlight", // highlight | underline | plain
+  showPinyin: false,
+  showTooltip: true,
+  disabledSites: [],
+  knownWords: []
+};
+
+const hasChromeStorage =
+  typeof chrome !== "undefined" && chrome.storage && chrome.storage.sync;
+
+const localFallbackListeners = [];
+
+function localFallbackRead(key, defaults) {
+  try {
+    const raw = localStorage.getItem(key);
+    if (!raw) return { ...defaults };
+    return { ...defaults, ...JSON.parse(raw) };
+  } catch (e) {
+    return { ...defaults };
+  }
+}
+
+// knownWords lives in storage.local: it can outgrow storage.sync's
+// 8 KB per-item quota. Everything else syncs across devices.
+const LOCAL_SETTING_KEYS = ["knownWords"];
+
+const HokusStore = {
+  getSettings(cb) {
+    if (hasChromeStorage) {
+      chrome.storage.sync.get(DEFAULT_SETTINGS, (syncResult) => {
+        const localDefaults = {};
+        LOCAL_SETTING_KEYS.forEach((k) => (localDefaults[k] = DEFAULT_SETTINGS[k]));
+        chrome.storage.local.get(localDefaults, (localResult) => {
+          cb({ ...DEFAULT_SETTINGS, ...syncResult, ...localResult });
+        });
+      });
+    } else {
+      cb(localFallbackRead("hokus-settings", DEFAULT_SETTINGS));
+    }
+  },
+  setSettings(patch) {
+    if (hasChromeStorage) {
+      const syncPatch = {};
+      const localPatch = {};
+      for (const [k, v] of Object.entries(patch)) {
+        if (LOCAL_SETTING_KEYS.includes(k)) localPatch[k] = v;
+        else syncPatch[k] = v;
+      }
+      if (Object.keys(syncPatch).length) chrome.storage.sync.set(syncPatch);
+      if (Object.keys(localPatch).length) chrome.storage.local.set(localPatch);
+    } else {
+      const merged = { ...localFallbackRead("hokus-settings", DEFAULT_SETTINGS), ...patch };
+      try {
+        localStorage.setItem("hokus-settings", JSON.stringify(merged));
+      } catch (e) { /* private mode etc. */ }
+      localFallbackListeners.forEach((fn) => fn(patch));
+    }
+  },
+  onSettingsChanged(cb) {
+    if (hasChromeStorage) {
+      chrome.storage.onChanged.addListener((changes, area) => {
+        if (area !== "sync" && area !== "local") return;
+        const patch = {};
+        for (const key of Object.keys(changes)) {
+          if (key === "hokusStats") continue; // stats, not a setting
+          patch[key] = changes[key].newValue;
+        }
+        if (Object.keys(patch).length) cb(patch);
+      });
+    } else {
+      localFallbackListeners.push(cb);
+    }
+  },
+  getStats(cb) {
+    const defaults = { totalReplaced: 0, byLevel: {}, pagesTouched: 0 };
+    if (typeof chrome !== "undefined" && chrome.storage && chrome.storage.local) {
+      chrome.storage.local.get({ hokusStats: defaults }, (r) => cb({ ...defaults, ...r.hokusStats }));
+    } else {
+      cb(localFallbackRead("hokus-stats", defaults));
+    }
+  },
+  addStats(delta) {
+    this.getStats((stats) => {
+      stats.totalReplaced += delta.totalReplaced || 0;
+      stats.pagesTouched += delta.pagesTouched || 0;
+      for (const [lvl, n] of Object.entries(delta.byLevel || {})) {
+        stats.byLevel[lvl] = (stats.byLevel[lvl] || 0) + n;
+      }
+      this.setStatsRaw(stats);
+    });
+  },
+  setStatsRaw(stats) {
+    if (typeof chrome !== "undefined" && chrome.storage && chrome.storage.local) {
+      chrome.storage.local.set({ hokusStats: stats });
+    } else {
+      try {
+        localStorage.setItem("hokus-stats", JSON.stringify(stats));
+      } catch (e) { /* ignore */ }
+    }
+  },
+  resetStats() {
+    this.setStatsRaw({ totalReplaced: 0, byLevel: {}, pagesTouched: 0 });
+  }
+};
+
 // Expose on window so both the popup and the content script
-// can access the data and loader.
+// can access the data and helpers.
 if (typeof window !== "undefined") {
   window.HSK1_WORDS = HSK1_WORDS;
   window.HSK2_WORDS = HSK2_WORDS;
@@ -704,7 +865,15 @@ if (typeof window !== "undefined") {
   window.HSK4_WORDS = HSK4_WORDS;
   window.HSK5_WORDS = HSK5_WORDS;
   window.HSK6_WORDS = HSK6_WORDS;
-
   window.loadHSKLevelsUpTo = loadHSKLevelsUpTo;
+
+  window.Hokus = {
+    getHSKLevels,
+    loadHSKLevelsUpTo,
+    deriveMatchTerms,
+    HokusStore,
+    DEFAULT_SETTINGS,
+    MAX_LEVEL: 6
+  };
 }
 

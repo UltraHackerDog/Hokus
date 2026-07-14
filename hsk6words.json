@@ -392,7 +392,7 @@
   {
     "english": "shell; conch",
     "chinese": "贝壳",
-    "pinyin": "bèikè"
+    "pinyin": "bèiké"
   },
   {
     "english": "rush about",
@@ -453,6 +453,11 @@
     "english": "Burst",
     "chinese": "迸发",
     "pinyin": "bèngfā"
+  },
+  {
+    "english": "by no means; not at all",
+    "chinese": "并非",
+    "pinyin": "bìngfēi"
   },
   {
     "english": "force; compel",
@@ -2045,6 +2050,11 @@
     "pinyin": "dībà"
   },
   {
+    "english": "stare at",
+    "chinese": "盯",
+    "pinyin": "dīng"
+  },
+  {
     "english": "be hostile to; antagonize",
     "chinese": "敌视",
     "pinyin": "díshì"
@@ -2312,7 +2322,7 @@
   {
     "english": "The Dragon Boat Festival",
     "chinese": "端午节",
-    "pinyin": "uānwǔjié"
+    "pinyin": "Duānwǔjié"
   },
   {
     "english": "correct",
@@ -3768,6 +3778,11 @@
     "english": "harmony",
     "chinese": "和睦",
     "pinyin": "hémù"
+  },
+  {
+    "english": "trace; mark",
+    "chinese": "痕迹",
+    "pinyin": "hénjì"
   },
   {
     "english": "kind; polite",
@@ -6030,6 +6045,11 @@
     "pinyin": "mábì"
   },
   {
+    "english": "ambush",
+    "chinese": "埋伏",
+    "pinyin": "máifú"
+  },
+  {
     "english": "numbness",
     "chinese": "麻木",
     "pinyin": "mámù"
@@ -6333,6 +6353,11 @@
     "english": "call; nominate",
     "chinese": "命名",
     "pinyin": "mìngmíng"
+  },
+  {
+    "english": "baffling; inexplicable",
+    "chinese": "莫名其妙",
+    "pinyin": "mòmíngqímiào"
   },
   {
     "english": "fumble; grope",
@@ -6950,6 +6975,21 @@
     "pinyin": "pùbù"
   },
   {
+    "english": "by every possible means",
+    "chinese": "千方百计",
+    "pinyin": "qiānfāngbǎijì"
+  },
+  {
+    "english": "influence imperceptibly",
+    "chinese": "潜移默化",
+    "pinyin": "qiányímòhuà"
+  },
+  {
+    "english": "up to now; so far",
+    "chinese": "迄今为止",
+    "pinyin": "qìjīnwéizhǐ"
+  },
+  {
     "english": "Expect",
     "chinese": "期望",
     "pinyin": "qīwàng"
@@ -6983,6 +7023,16 @@
     "english": "cheongsam",
     "chinese": "旗袍",
     "pinyin": "qípáo"
+  },
+  {
+    "english": "work together as one",
+    "chinese": "齐心协力",
+    "pinyin": "qíxīnxiélì"
+  },
+  {
+    "english": "outrageous; preposterous",
+    "chinese": "岂有此理",
+    "pinyin": "qǐyǒucǐlǐ"
   },
   {
     "english": "flag",
@@ -7540,6 +7590,11 @@
     "pinyin": "rěhuò"
   },
   {
+    "english": "eyes brimming with tears",
+    "chinese": "热泪盈眶",
+    "pinyin": "rèlèiyíngkuàng"
+  },
+  {
     "english": "Hot",
     "chinese": "热门",
     "pinyin": "rèmén"
@@ -7633,6 +7688,16 @@
     "english": "still",
     "chinese": "仍旧",
     "pinyin": "réngjiù"
+  },
+  {
+    "english": "heavy burden, long road ahead",
+    "chinese": "任重道远",
+    "pinyin": "rènzhòngdàoyuǎn"
+  },
+  {
+    "english": "change with each passing day",
+    "chinese": "日新月异",
+    "pinyin": "rìxīnyuèyì"
   },
   {
     "english": "increasingly",
@@ -7838,6 +7903,11 @@
     "english": "luxurious",
     "chinese": "奢侈",
     "pinyin": "shēchǐ"
+  },
+  {
+    "english": "profound friendship",
+    "chinese": "深情厚谊",
+    "pinyin": "shēnqínghòuyì"
   },
   {
     "english": "Tongue",
@@ -9253,6 +9323,11 @@
     "english": "mirage; deliria",
     "chinese": "妄想",
     "pinyin": "wàngxiǎng"
+  },
+  {
+    "english": "feed (an animal or person)",
+    "chinese": "喂",
+    "pinyin": "wèi"
   },
   {
     "english": "Not worth mentioning",
@@ -12423,80 +12498,5 @@
     "english": "work and rest",
     "chinese": "作息",
     "pinyin": "zuòxī"
-  },
-  {
-    "english": "grandfather",
-    "chinese": "祖父",
-    "pinyin": "zǔfù"
-  },
-  {
-    "english": "Motherland",
-    "chinese": "祖国",
-    "pinyin": "zǔguó"
-  },
-  {
-    "english": "Ancestors",
-    "chinese": "祖先",
-    "pinyin": "zǔxiān"
-  },
-  {
-    "english": "Study intensively",
-    "chinese": "钻研",
-    "pinyin": "zuānyán"
-  },
-  {
-    "english": "Diamonds",
-    "chinese": "钻石",
-    "pinyin": "zuànshí"
-  },
-  {
-    "english": "Lips",
-    "chinese": "嘴唇",
-    "pinyin": "zuǐchún"
-  },
-  {
-    "english": "Criminal",
-    "chinese": "罪犯",
-    "pinyin": "zuìfàn"
-  },
-  {
-    "english": "dignity",
-    "chinese": "尊严",
-    "pinyin": "zūnyán"
-  },
-  {
-    "english": "follow",
-    "chinese": "遵循",
-    "pinyin": "zūnxún"
-  },
-  {
-    "english": "decide",
-    "chinese": "做主",
-    "pinyin": "zuòzhǔ"
-  },
-  {
-    "english": "Motto",
-    "chinese": "座右铭",
-    "pinyin": "zuòyòumíng"
-  },
-  {
-    "english": "Cheat",
-    "chinese": "作弊",
-    "pinyin": "zuòbì"
-  },
-  {
-    "english": "cancel, blank out",
-    "chinese": "作废",
-    "pinyin": "zuòfèi"
-  },
-  {
-    "english": "style",
-    "chinese": "作风",
-    "pinyin": "zuòfēng"
-  },
-  {
-    "english": "work and rest",
-    "chinese": "作息",
-    "pinyin": "zuòxī"
-  }  
+  }
 ]

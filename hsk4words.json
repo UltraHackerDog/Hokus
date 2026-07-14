@@ -7,7 +7,7 @@
   {
     "english": "arrange",
     "chinese": "安排",
-    "pinyin": "ānpá"
+    "pinyin": "ānpái"
   },
   {
     "english": "security",
@@ -67,12 +67,12 @@
   {
     "english": "times",
     "chinese": "倍",
-    "pinyin": "bè"
+    "pinyin": "bèi"
   },
   {
     "english": "originally",
     "chinese": "本来",
-    "pinyin": "běnlá"
+    "pinyin": "běnlái"
   },
   {
     "english": "stupid",
@@ -167,7 +167,7 @@
   {
     "english": "guess",
     "chinese": "猜",
-    "pinyin": "cā"
+    "pinyin": "cāi"
   },
   {
     "english": "Material Science",
@@ -227,7 +227,7 @@
   {
     "english": "Become",
     "chinese": "成为",
-    "pinyin": "chéngwé"
+    "pinyin": "chéngwéi"
   },
   {
     "english": "honest",
@@ -257,7 +257,7 @@
   {
     "english": "A business travel",
     "chinese": "出差",
-    "pinyin": "chūchā"
+    "pinyin": "chūchāi"
   },
   {
     "english": "Set out",
@@ -297,7 +297,7 @@
   {
     "english": "Always",
     "chinese": "从来",
-    "pinyin": "cónglá"
+    "pinyin": "cónglái"
   },
   {
     "english": "careless",
@@ -352,7 +352,7 @@
   {
     "english": "Probably",
     "chinese": "大概",
-    "pinyin": "dàgà"
+    "pinyin": "dàgài"
   },
   {
     "english": "Embassy",
@@ -367,7 +367,7 @@
   {
     "english": "wear",
     "chinese": "戴",
-    "pinyin": "dà"
+    "pinyin": "dài"
   },
   {
     "english": "doctor",
@@ -425,19 +425,19 @@
     "pinyin": "dìdiǎn"
   },
   {
-    "english": "have to",
-    "chinese": "得（助动词）",
-    "pinyin": "dě"
+    "english": "have to; must",
+    "chinese": "得",
+    "pinyin": "děi"
   },
   {
     "english": "Boarding pass",
     "chinese": "登机牌",
-    "pinyin": "dēngjīpá"
+    "pinyin": "dēngjīpái"
   },
   {
-    "english": "děng Wait (verb)",
+    "english": "wait",
     "chinese": "等",
-    "pinyin": "（动）"
+    "pinyin": "děng"
   },
   {
     "english": "low",
@@ -642,7 +642,7 @@
   {
     "english": "Cheers!",
     "chinese": "干杯",
-    "pinyin": "gānbē"
+    "pinyin": "gānbēi"
   },
   {
     "english": "catch up with",
@@ -942,7 +942,7 @@
   {
     "english": "accumulation",
     "chinese": "积累",
-    "pinyin": "jīlě"
+    "pinyin": "jīlěi"
   },
   {
     "english": "timely",
@@ -1017,7 +1017,7 @@
   {
     "english": "Reduce weight",
     "chinese": "减肥",
-    "pinyin": "jiǎnfé"
+    "pinyin": "jiǎnféi"
   },
   {
     "english": "reduce",
@@ -1032,7 +1032,7 @@
   {
     "english": "future",
     "chinese": "将来",
-    "pinyin": "jiānglá"
+    "pinyin": "jiānglái"
   },
   {
     "english": "bonus",
@@ -1142,7 +1142,7 @@
   {
     "english": "Marvellous",
     "chinese": "精彩",
-    "pinyin": "jīngcǎ"
+    "pinyin": "jīngcǎi"
   },
   {
     "english": "Economics",
@@ -1362,7 +1362,7 @@
   {
     "english": "Waste",
     "chinese": "浪费",
-    "pinyin": "làngfè"
+    "pinyin": "làngfèi"
   },
   {
     "english": "romantic",
@@ -1447,7 +1447,7 @@
   {
     "english": "in addition",
     "chinese": "另外",
-    "pinyin": "lìngwà"
+    "pinyin": "lìngwài"
   },
   {
     "english": "stay",
@@ -1527,7 +1527,7 @@
   {
     "english": "Free of charge",
     "chinese": "免费",
-    "pinyin": "miǎnfè"
+    "pinyin": "miǎnfèi"
   },
   {
     "english": "second",
@@ -1567,7 +1567,7 @@
   {
     "english": "within",
     "chinese": "内",
-    "pinyin": "nè"
+    "pinyin": "nèi"
   },
   {
     "english": "content",
@@ -1617,7 +1617,7 @@
   {
     "english": "accompany",
     "chinese": "陪",
-    "pinyin": "pé"
+    "pinyin": "péi"
   },
   {
     "english": "criticism",
@@ -1842,7 +1842,7 @@
   {
     "english": "slightly",
     "chinese": "稍微",
-    "pinyin": "shāowē"
+    "pinyin": "shāowēi"
   },
   {
     "english": "Spoon",
@@ -1897,7 +1897,7 @@
   {
     "english": "fail",
     "chinese": "失败",
-    "pinyin": "shībà"
+    "pinyin": "shībài"
   },
   {
     "english": "Disappointment",
@@ -1922,7 +1922,7 @@
   {
     "english": "really",
     "chinese": "实在",
-    "pinyin": "shízà"
+    "pinyin": "shízài"
   },
   {
     "english": "make",
@@ -2017,7 +2017,7 @@
   {
     "english": "Handsome",
     "chinese": "帅",
-    "pinyin": "shuà"
+    "pinyin": "shuài"
   },
   {
     "english": "Incidentally",
@@ -2057,7 +2057,7 @@
   {
     "english": "Plastic bag",
     "chinese": "塑料袋",
-    "pinyin": "sùliàodà"
+    "pinyin": "sùliàodài"
   },
   {
     "english": "acid",
@@ -2087,12 +2087,12 @@
   {
     "english": "platform",
     "chinese": "台",
-    "pinyin": "tá"
+    "pinyin": "tái"
   },
   {
     "english": "Lift",
     "chinese": "抬",
-    "pinyin": "tá"
+    "pinyin": "tái"
   },
   {
     "english": "attitude",
@@ -2562,7 +2562,7 @@
   {
     "english": "Think",
     "chinese": "以为",
-    "pinyin": "yǐwé"
+    "pinyin": "yǐwéi"
   },
   {
     "english": "Opinion",
@@ -2662,7 +2662,7 @@
   {
     "english": "Cheerful",
     "chinese": "愉快",
-    "pinyin": "yúkuà"
+    "pinyin": "yúkuài"
   },
   {
     "english": "Therefore",
@@ -2697,7 +2697,7 @@
   {
     "english": "Original",
     "chinese": "原来",
-    "pinyin": "yuánlá"
+    "pinyin": "yuánlái"
   },
   {
     "english": "Forgive",
@@ -2887,7 +2887,7 @@
   {
     "english": "around",
     "chinese": "周围",
-    "pinyin": "zhōuwé"
+    "pinyin": "zhōuwéi"
   },
   {
     "english": "idea",
@@ -2987,7 +2987,7 @@
   {
     "english": "seat",
     "chinese": "座位",
-    "pinyin": "zuòwè"
+    "pinyin": "zuòwèi"
   },
   {
     "english": "Effect",
